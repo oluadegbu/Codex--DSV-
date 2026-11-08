@@ -1,0 +1,51 @@
+{
+  "scope": "No discovered dataset entries; archive workflow blocked",
+  "dataset_counts": {
+    "PASS": 0,
+    "CONDITIONAL": 0,
+    "FAIL": 0,
+    "BLOCKED": 0
+  },
+  "blocked_dataset_count_unknown": true,
+  "workflow_status": "BLOCKED",
+  "datasets": [],
+  "dimensions": [
+    {
+      "purpose": "candle_signal_research",
+      "status": "BLOCKED",
+      "reason": "No transferred dataset independently inspected or rights verified"
+    },
+    {
+      "purpose": "tick_execution_simulation",
+      "status": "BLOCKED",
+      "reason": "No transferred dataset independently inspected or rights verified"
+    },
+    {
+      "purpose": "spread_slippage_modelling",
+      "status": "BLOCKED",
+      "reason": "No transferred dataset independently inspected or rights verified"
+    },
+    {
+      "purpose": "out_of_sample_validation",
+      "status": "BLOCKED",
+      "reason": "No transferred dataset independently inspected or rights verified"
+    },
+    {
+      "purpose": "broker_specific_mt5_simulation",
+      "status": "BLOCKED",
+      "reason": "No transferred dataset independently inspected or rights verified"
+    },
+    {
+      "purpose": "futures_contract_aware_simulation",
+      "status": "BLOCKED",
+      "reason": "No transferred dataset independently inspected or rights verified"
+    }
+  ],
+  "thresholds": {
+    "PASS": "Complete actual quality, coverage, provenance and intended research rights verified for stated purpose",
+    "CONDITIONAL": "Actual limited technical usability demonstrated; named outstanding limitations",
+    "FAIL": "Observed invalid, inadequate or unusable data",
+    "BLOCKED": "Dataset identified but inspection or required authorization unavailable"
+  },
+  "m1_is_bid_ask_tick_history": false
+}

@@ -1,0 +1,24 @@
+{
+  "status": "BLOCKED",
+  "actual_file_count": null,
+  "datasets_inspected": 0,
+  "reason": "VPS_OFFLINE_AND_RESTRICTED_WORKER_UNVERIFIED",
+  "source_modified": false,
+  "sealed_holdout_accessed": false,
+  "scope": "Transferred VPS archive only; not earlier research proxy datasets",
+  "inventory_complete": false,
+  "files": [],
+  "instrument_groups_requested": [
+    "EURUSD M1",
+    "GBPUSD M1",
+    "XAUUSD / Gold",
+    "BTCUSD / BTCUSDT",
+    "Other FX",
+    "ES / MES",
+    "NQ / MNQ",
+    "YM / MYM",
+    "GC / MGC",
+    "Other crypto / futures"
+  ],
+  "note": "Requested instrument groups are not discovered datasets."
+}

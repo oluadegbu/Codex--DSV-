@@ -1,0 +1,21 @@
+{
+  "project": "DAT_MT5",
+  "phase": "6.7",
+  "as_of": "2026-11-08",
+  "status": "BLOCKED",
+  "datasets_inspected": 0,
+  "certified_datasets": 0,
+  "qualifying_edge_candidates": 0,
+  "dependency": "Existing approved standard-user foreground launch and private return of audit outputs",
+  "remote_registry_status": "OFFLINE",
+  "restricted_worker_status": "UNVERIFIED",
+  "dmb_action": "Record dependency only; no registry/orchestration duplication or worker reassignment requested",
+  "new_cross_project_dependency": false,
+  "trading_authority": false,
+  "broker_connection_authorized": false,
+  "shadow_enabled": false,
+  "next_automated_action": "Validate returned restricted-worker evidence and reconcile actual census before quality audit",
+  "human_action": "Run existing Phase 6.6S foreground command in approved non-admin session",
+  "publication": "Draft PR #2 only; no merge",
+  "sealed_holdout_accessed": false
+}

@@ -1,0 +1,105 @@
+{
+  "coverage_verified": false,
+  "groups": [
+    {
+      "instrument": "EURUSD M1",
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "observations": null,
+      "timeframe": null,
+      "timezone": null,
+      "status": "BLOCKED",
+      "evidence": "No source content inspected; filenames not used to infer coverage."
+    },
+    {
+      "instrument": "GBPUSD M1",
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "observations": null,
+      "timeframe": null,
+      "timezone": null,
+      "status": "BLOCKED",
+      "evidence": "No source content inspected; filenames not used to infer coverage."
+    },
+    {
+      "instrument": "XAUUSD / Gold",
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "observations": null,
+      "timeframe": null,
+      "timezone": null,
+      "status": "BLOCKED",
+      "evidence": "No source content inspected; filenames not used to infer coverage."
+    },
+    {
+      "instrument": "BTCUSD / BTCUSDT",
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "observations": null,
+      "timeframe": null,
+      "timezone": null,
+      "status": "BLOCKED",
+      "evidence": "No source content inspected; filenames not used to infer coverage."
+    },
+    {
+      "instrument": "Other FX",
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "observations": null,
+      "timeframe": null,
+      "timezone": null,
+      "status": "BLOCKED",
+      "evidence": "No source content inspected; filenames not used to infer coverage."
+    },
+    {
+      "instrument": "ES / MES",
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "observations": null,
+      "timeframe": null,
+      "timezone": null,
+      "status": "BLOCKED",
+      "evidence": "No source content inspected; filenames not used to infer coverage."
+    },
+    {
+      "instrument": "NQ / MNQ",
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "observations": null,
+      "timeframe": null,
+      "timezone": null,
+      "status": "BLOCKED",
+      "evidence": "No source content inspected; filenames not used to infer coverage."
+    },
+    {
+      "instrument": "YM / MYM",
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "observations": null,
+      "timeframe": null,
+      "timezone": null,
+      "status": "BLOCKED",
+      "evidence": "No source content inspected; filenames not used to infer coverage."
+    },
+    {
+      "instrument": "GC / MGC",
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "observations": null,
+      "timeframe": null,
+      "timezone": null,
+      "status": "BLOCKED",
+      "evidence": "No source content inspected; filenames not used to infer coverage."
+    },
+    {
+      "instrument": "Other crypto / futures",
+      "first_timestamp": null,
+      "last_timestamp": null,
+      "observations": null,
+      "timeframe": null,
+      "timezone": null,
+      "status": "BLOCKED",
+      "evidence": "No source content inspected; filenames not used to infer coverage."
+    }
+  ]
+}
