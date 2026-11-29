@@ -46,5 +46,22 @@
     "trusted_branch_created": false,
     "production_changes": false,
     "persistent_activation": false
+  },
+  "reporting_completion": {
+    "development_commit": "2be08c85399ff04ca09934101383c310596418cd",
+    "GitHub_exact_STATUS_readback": true,
+    "draft": true,
+    "merged": false,
+    "main_unchanged": "0af1f4208da6d5f799ec68d48aab5fb4800159d0",
+    "Windows": {
+      "updated_utc": "2026-11-29T08:39:35.0433462Z",
+      "sha256": "8e52fb5ec2728bc1b4c70957623779918a1845cdb44528f6b9b889aa19e62435",
+      "bytes": 7851,
+      "backup": "MASTER_STATUS.before-DMB-20261129T083934Z.md",
+      "snapshot": "MASTER_STATUS.DMB-20261129T083934Z.md",
+      "readback_verified": true,
+      "process_exit": 0,
+      "scope": "Dedicated reporting file only; no worker launch"
+    }
   }
 }
