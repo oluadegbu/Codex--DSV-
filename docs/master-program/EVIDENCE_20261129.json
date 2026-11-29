@@ -1,0 +1,67 @@
+{
+  "updated_utc": "2026-11-29T08:33:22Z",
+  "mode": "OFFLINE_PLANNING_AND_READ_ONLY_MANAGEMENT",
+  "source_baseline": "baa398bcce82d3c00dace61b6b647153308503de",
+  "new_tests": {
+    "suite": "tests/test_program_queue.py",
+    "passed": 9,
+    "failed": 0,
+    "scope": "offline graph and authority-boundary checks; no native worker"
+  },
+  "queue": {
+    "projects": 21,
+    "enumerated_actions": 66,
+    "unknown_external_backlogs": "NOT_INCLUDED_AS_KNOWN_TOTAL",
+    "dispatch_enabled": false
+  },
+  "windows_observation": {
+    "host": "WIN-HQAAFGGU1AM",
+    "effective_account": "Administrator",
+    "admin": true,
+    "integrity": "HIGH",
+    "integrity_sid": "S-1-16-12288",
+    "worker_eligible": false,
+    "DirectiveCodex_enabled": true,
+    "process_chain": "powershell -> node -> node -> powershell -> explorer",
+    "node_runtime_owner": "Administrator/OpenClaw",
+    "shell_exit": 0,
+    "native_Codex_launched": false,
+    "claim_limit": "Metadata only; no OS isolation or current restricted-token certification"
+  },
+  "report_before": {
+    "sha256": "29ae9ca2f08a1711dd67126c5d6ec155ac808bbba8193cad7156f52d1fe34065",
+    "bytes": 5473
+  },
+  "eod": {
+    "existing_enabled": true,
+    "timezone": "America/Toronto",
+    "daily_local": "19:00 (flexible schedule)",
+    "configuration_changed": false,
+    "last_run": null
+  },
+  "gates": {
+    "REQUEST_0011": "WITHHELD",
+    "REQUEST_0009": "WITHHELD",
+    "signer_enrollment": false,
+    "trusted_branch_created": false,
+    "production_changes": false,
+    "persistent_activation": false
+  },
+  "reporting_completion": {
+    "development_commit": "2be08c85399ff04ca09934101383c310596418cd",
+    "GitHub_exact_STATUS_readback": true,
+    "draft": true,
+    "merged": false,
+    "main_unchanged": "0af1f4208da6d5f799ec68d48aab5fb4800159d0",
+    "Windows": {
+      "updated_utc": "2026-11-29T08:39:35.0433462Z",
+      "sha256": "8e52fb5ec2728bc1b4c70957623779918a1845cdb44528f6b9b889aa19e62435",
+      "bytes": 7851,
+      "backup": "MASTER_STATUS.before-DMB-20261129T083934Z.md",
+      "snapshot": "MASTER_STATUS.DMB-20261129T083934Z.md",
+      "readback_verified": true,
+      "process_exit": 0,
+      "scope": "Dedicated reporting file only; no worker launch"
+    }
+  }
+}

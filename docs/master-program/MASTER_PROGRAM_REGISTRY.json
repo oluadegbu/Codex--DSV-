@@ -1,0 +1,376 @@
+{
+  "schema_version": 1,
+  "kind": "PROPOSED_MASTER_REGISTRY_NOT_RUNTIME_POLICY",
+  "updated_utc": "2026-11-29T09:55:52Z",
+  "runtime_registry_preserved": "portfolio/REGISTRY.v1.json",
+  "active_workers_verified": 0,
+  "full_unknown_backlogs": "UNVERIFIED",
+  "projects": [
+    {
+      "id": "DMB",
+      "owner": "DMB workstream (role; assignment unverified)",
+      "current_state": "SCOPED_OFFLINE_EVIDENCE_EXTERNAL_GATES_BLOCKED",
+      "enumerated_remaining_actions": 6,
+      "workspace": null,
+      "repository": "oluadegbu/Codex--DSV-",
+      "worker": null,
+      "action_ids": [
+        "DMB-01",
+        "DMB-02",
+        "DMB-03",
+        "DMB-04",
+        "DMB-05",
+        "DMB-06"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "DDB",
+      "owner": "DDB workstream (role; assignment unverified)",
+      "current_state": "SCOPED_OFFLINE_EVIDENCE_EXTERNAL_GATES_BLOCKED",
+      "enumerated_remaining_actions": 7,
+      "workspace": "PROPOSED: C:\\Users\\DirectiveCodex\\AppData\\Local\\Directive\\DMB-DDB-cert-0011",
+      "repository": "oluadegbu/Codex--DSV-",
+      "worker": null,
+      "action_ids": [
+        "DDB-01",
+        "DDB-02",
+        "DDB-03",
+        "DDB-04",
+        "DDB-05",
+        "DDB-06",
+        "DDB-07"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "DCI",
+      "owner": "DCI workstream (role; assignment unverified)",
+      "current_state": "SCOPED_OFFLINE_EVIDENCE_EXTERNAL_GATES_BLOCKED",
+      "enumerated_remaining_actions": 5,
+      "workspace": null,
+      "repository": "oluadegbu/Codex--DSV-",
+      "worker": null,
+      "action_ids": [
+        "DCI-01",
+        "DCI-02",
+        "DCI-03",
+        "DCI-04",
+        "DCI-05"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "DAT_FUTURES",
+      "owner": "DAT_FUTURES workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 3,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "DAT_FUTURES-01",
+        "DAT_FUTURES-02",
+        "DAT_FUTURES-03"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "DAT_MT5",
+      "owner": "DAT_MT5 workstream (role; assignment unverified)",
+      "current_state": "VERIFIED_PUBLISHED_OFFLINE_CONTRACTS_NATIVE_BLOCKED",
+      "enumerated_remaining_actions": 8,
+      "workspace": null,
+      "repository": "oluadegbu/Codex--DSV-",
+      "worker": null,
+      "action_ids": [
+        "DAT_MT5-01",
+        "DAT_MT5-02",
+        "DAT_MT5-03",
+        "DAT_MT5-04",
+        "DAT_MT5-05",
+        "DAT_MT5-06",
+        "DAT_MT5-07",
+        "DAT_MT5-08",
+        "DAT_MT5-09",
+        "DAT_MT5-10"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED",
+      "scoped_completed_actions": [
+        "DAT_MT5-09",
+        "DAT_MT5-10"
+      ],
+      "evidence_commit": "f01df22f78e74f5c8f43b27fd5edd7fc6dff0fe8"
+    },
+    {
+      "id": "DPM",
+      "owner": "DPM workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 3,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "DPM-01",
+        "DPM-02",
+        "DPM-03"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "DSV",
+      "owner": "DSV workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 3,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "DSV-01",
+        "DSV-02",
+        "DSV-03"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "OPENCLAW",
+      "owner": "OPENCLAW workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 2,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "OPENCLAW-01",
+        "OPENCLAW-02"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "TEMPORAL",
+      "owner": "TEMPORAL workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 3,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "TEMPORAL-01",
+        "TEMPORAL-02",
+        "TEMPORAL-03"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "PULSE",
+      "owner": "PULSE workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 2,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "PULSE-01",
+        "PULSE-02"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "BHB",
+      "owner": "BHB workstream (role; assignment unverified)",
+      "current_state": "SCOPED_OFFLINE_EVIDENCE_EXTERNAL_GATES_BLOCKED",
+      "enumerated_remaining_actions": 2,
+      "workspace": null,
+      "repository": "oluadegbu/Codex--DSV-",
+      "worker": null,
+      "action_ids": [
+        "BHB-01",
+        "BHB-02"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "HEG",
+      "owner": "HEG workstream (role; assignment unverified)",
+      "current_state": "SCOPED_OFFLINE_EVIDENCE_EXTERNAL_GATES_BLOCKED",
+      "enumerated_remaining_actions": 3,
+      "workspace": null,
+      "repository": "oluadegbu/Codex--DSV-",
+      "worker": null,
+      "action_ids": [
+        "HEG-01",
+        "HEG-02",
+        "HEG-03"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "TRADING_EDGE_RESEARCH",
+      "owner": "TRADING_EDGE_RESEARCH workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 3,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "TRADING_EDGE_RESEARCH-01",
+        "TRADING_EDGE_RESEARCH-02",
+        "TRADING_EDGE_RESEARCH-03"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "DIRECTIVE_SMC",
+      "owner": "DIRECTIVE_SMC workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 2,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "DIRECTIVE_SMC-01",
+        "DIRECTIVE_SMC-02"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "DIRECTIVE_ENGINE_PRO",
+      "owner": "DIRECTIVE_ENGINE_PRO workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 2,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "DIRECTIVE_ENGINE_PRO-01",
+        "DIRECTIVE_ENGINE_PRO-02"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "DIRECTIVE_ORB",
+      "owner": "DIRECTIVE_ORB workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 2,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "DIRECTIVE_ORB-01",
+        "DIRECTIVE_ORB-02"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "DATI",
+      "owner": "DATI workstream (role; assignment unverified)",
+      "current_state": "QUEUED",
+      "enumerated_remaining_actions": 1,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "DATI-01"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "DAR",
+      "owner": "DAR workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 2,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "DAR-01",
+        "DAR-02"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "VMA",
+      "owner": "VMA workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 2,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "VMA-01",
+        "VMA-02"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "CRYPTO_RESEARCH",
+      "owner": "CRYPTO_RESEARCH workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 2,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "CRYPTO_RESEARCH-01",
+        "CRYPTO_RESEARCH-02"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    },
+    {
+      "id": "CRYPTO_EXECUTION_PLANNED",
+      "owner": "CRYPTO_EXECUTION_PLANNED workstream (role; assignment unverified)",
+      "current_state": "UNVERIFIED",
+      "enumerated_remaining_actions": 1,
+      "workspace": null,
+      "repository": null,
+      "worker": null,
+      "action_ids": [
+        "CRYPTO_EXECUTION_PLANNED-01"
+      ],
+      "operational_readiness": "NOT_CERTIFIED",
+      "live_authority": "NOT_GRANTED"
+    }
+  ],
+  "related_infrastructure": [
+    "GEA",
+    "Trad1",
+    "DAT GEA",
+    "Windows VPS"
+  ],
+  "infrastructure_registry": "Existing infrastructure audit retained locally; publication and live host inventory remain unverified.",
+  "protected_milestone": {
+    "name": "DAT Temporal Integration",
+    "architecture_approval": "PRESERVED",
+    "implementation": "UNVERIFIED"
+  },
+  "excluded": "Unrelated Claude Hetzner project",
+  "dcdl": {
+    "priority": "P0",
+    "implementation": "OFFLINE_A_B_C_PASS",
+    "native": "BLOCKED",
+    "registry_actions": 66,
+    "verified_scoped_contracts_complete": 2,
+    "remaining_enumerated_actions": 64,
+    "unknown_external_backlogs": "UNVERIFIED"
+  }
+}

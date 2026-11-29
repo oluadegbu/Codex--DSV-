@@ -1,0 +1,55 @@
+{
+  "development_commit": "5aee0a063d3e75c745b6729b93fa5d412fd5ce8b",
+  "GitHub_STATUS_exact_readback": true,
+  "PR": 3,
+  "draft": true,
+  "merged": false,
+  "Windows": {
+    "updated_utc": "2026-11-29T09:59:27.6883837Z",
+    "file": "C:\\Directive\\MasterReports\\MASTER_STATUS.md",
+    "bytes": 10710,
+    "sha256": "7a938c018c751dd5c141e95dd5fdd13b7ec43fef8f8d5c234c5061129e90fe98",
+    "preimage_sha256": "8e52fb5ec2728bc1b4c70957623779918a1845cdb44528f6b9b889aa19e62435",
+    "backup": "MASTER_STATUS.before-DCDL-20261129T095927Z.md",
+    "snapshot": "MASTER_STATUS.DCDL-20261129T095927Z.md",
+    "readback_verified": true,
+    "process_exit": 0,
+    "scope": "reporting file only"
+  },
+  "native_execution": false,
+  "persistent_activation": false,
+  "CI_at_close": {
+    "workflow_runs": [
+      {
+        "id": 46250023131,
+        "name": "DMB self-contained Windows shadow package",
+        "status": "in_progress",
+        "conclusion": null,
+        "run_number": 58,
+        "jobs_url": "https://api.github.com/repos/oluadegbu/Codex--DSV-/actions/runs/46250023131/jobs",
+        "logs_url": "https://api.github.com/repos/oluadegbu/Codex--DSV-/actions/runs/46250023131/logs",
+        "workflow_id": 384009399
+      },
+      {
+        "id": 46250023132,
+        "name": "DCI deterministic checks",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 107,
+        "jobs_url": "https://api.github.com/repos/oluadegbu/Codex--DSV-/actions/runs/46250023132/jobs",
+        "logs_url": "https://api.github.com/repos/oluadegbu/Codex--DSV-/actions/runs/46250023132/logs",
+        "workflow_id": 382513996
+      },
+      {
+        "id": 46250023228,
+        "name": "Windows DDB offline adapter and review package",
+        "status": "completed",
+        "conclusion": "success",
+        "run_number": 10,
+        "jobs_url": "https://api.github.com/repos/oluadegbu/Codex--DSV-/actions/runs/46250023228/jobs",
+        "logs_url": "https://api.github.com/repos/oluadegbu/Codex--DSV-/actions/runs/46250023228/logs",
+        "workflow_id": 393946344
+      }
+    ]
+  }
+}

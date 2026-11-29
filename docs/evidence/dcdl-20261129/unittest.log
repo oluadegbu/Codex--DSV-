@@ -1,0 +1,27 @@
+test_audit_corruption_blocks_dispatch (ddb_tests.test_development_loop.DevelopmentLoopTests.test_audit_corruption_blocks_dispatch) ... ok
+test_blocked_worker_does_not_block_other_worker (ddb_tests.test_development_loop.DevelopmentLoopTests.test_blocked_worker_does_not_block_other_worker) ... ok
+test_cancel_queued_and_dispatched_preserve_ambiguity (ddb_tests.test_development_loop.DevelopmentLoopTests.test_cancel_queued_and_dispatched_preserve_ambiguity) ... ok
+test_completion_crash_reconciles_controller_and_role_outbox (ddb_tests.test_development_loop.DevelopmentLoopTests.test_completion_crash_reconciles_controller_and_role_outbox) ... ok
+test_existing_planner_serializes_shared_path_lock (ddb_tests.test_development_loop.DevelopmentLoopTests.test_existing_planner_serializes_shared_path_lock) ... ok
+test_five_and_seven_minute_fallback_and_event_dedup (ddb_tests.test_development_loop.DevelopmentLoopTests.test_five_and_seven_minute_fallback_and_event_dedup) ... ok
+test_forged_success_and_native_substitution_never_finish (ddb_tests.test_development_loop.DevelopmentLoopTests.test_forged_success_and_native_substitution_never_finish) ... ok
+test_independent_completion_selects_correct_next_and_stops_at_objective (ddb_tests.test_development_loop.DevelopmentLoopTests.test_independent_completion_selects_correct_next_and_stops_at_objective) ... ok
+test_lease_expiry_preserves_locks_and_quarantines (ddb_tests.test_development_loop.DevelopmentLoopTests.test_lease_expiry_preserves_locks_and_quarantines) ... ok
+test_mailbox_projections_are_complete_and_never_reauthorize (ddb_tests.test_development_loop.DevelopmentLoopTests.test_mailbox_projections_are_complete_and_never_reauthorize) ... ok
+test_notices_deduplicated_without_approval_or_delivery (ddb_tests.test_development_loop.DevelopmentLoopTests.test_notices_deduplicated_without_approval_or_delivery) ... ok
+test_offline_transport_loss_recovers_once (ddb_tests.test_development_loop.DevelopmentLoopTests.test_offline_transport_loss_recovers_once) ... ok
+test_pause_stops_new_dispatch (ddb_tests.test_development_loop.DevelopmentLoopTests.test_pause_stops_new_dispatch) ... ok
+test_policy_and_template_drift_rejected (ddb_tests.test_development_loop.DevelopmentLoopTests.test_policy_and_template_drift_rejected) ... ok
+test_publication_crash_window_reuses_same_signed_directive (ddb_tests.test_development_loop.DevelopmentLoopTests.test_publication_crash_window_reuses_same_signed_directive) ... ok
+test_rebound_manifest_rejected_before_fixture_execution (ddb_tests.test_development_loop.DevelopmentLoopTests.test_rebound_manifest_rejected_before_fixture_execution) ... ok
+test_restart_and_duplicate_reports_do_not_duplicate_execution (ddb_tests.test_development_loop.DevelopmentLoopTests.test_restart_and_duplicate_reports_do_not_duplicate_execution) ... ok
+test_revoke_survives_restart (ddb_tests.test_development_loop.DevelopmentLoopTests.test_revoke_survives_restart) ... ok
+test_signature_rejection_and_cross_worker_route (ddb_tests.test_development_loop.DevelopmentLoopTests.test_signature_rejection_and_cross_worker_route) ... ok
+test_stale_source_cannot_dispatch (ddb_tests.test_development_loop.DevelopmentLoopTests.test_stale_source_cannot_dispatch) ... ok
+test_status_exact_commit_substitution_rejected (ddb_tests.test_development_loop.DevelopmentLoopTests.test_status_exact_commit_substitution_rejected) ... ok
+test_status_text_never_completes_or_authorizes_task (ddb_tests.test_development_loop.DevelopmentLoopTests.test_status_text_never_completes_or_authorizes_task) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.799s
+
+OK

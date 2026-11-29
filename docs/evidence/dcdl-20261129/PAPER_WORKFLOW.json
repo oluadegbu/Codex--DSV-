@@ -1,0 +1,109 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-11-29T09:50:27.328765+00:00",
+  "workflow": "intake -> dependency planner -> actual child -> verified result/ledger -> durable completion -> restart -> report",
+  "status": "PASS",
+  "scope": "real trusted Linux process execution with synthetic paper data; no actual Codex or hostile OS isolation certification",
+  "completed_jobs": 3,
+  "duplicate_dispatches": 0,
+  "controller_crash_exit_code": 73,
+  "restart_recovered_without_worker_rerun": [
+    "research-crash"
+  ],
+  "audit_valid": true,
+  "reservations_released": true,
+  "results": [
+    {
+      "task_id": "research-crash",
+      "correlation_id": "corr-research-crash",
+      "pid": 11398,
+      "uid": 1000,
+      "worker_git_commit": "e199bf91ce789fb98e7262d41b8b0fd4c6883fa3",
+      "exit_code": 0,
+      "process_group_terminated": true,
+      "fence": 1,
+      "files_sha256": {
+        "paper.sqlite": "bbffd1a2ac7b93721ef43733f66cb774c8d7379b90638f9f72c0ea4ee7675e7b",
+        "report.json": "1677cae592c3c50774d7186b6278921ee6cd2755fc5c7215b488382e01a60de9",
+        "result.json": "31253764ad44004595bda959e13cb251fe4d4e3a82127e5700954ddf6aa8bfb4",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "paper_events": [
+        "paper_entry",
+        "paper_mark",
+        "paper_exit"
+      ],
+      "synthetic": true,
+      "mode": "SHADOW",
+      "score": "0.9150",
+      "receipt_sha256": "2bae8f61931e6e526b31d54a23e6f82045d09d679e4ba04b60e175c260cd48ec"
+    },
+    {
+      "task_id": "research-002",
+      "correlation_id": "corr-research-002",
+      "pid": 11379,
+      "uid": 1000,
+      "worker_git_commit": "e199bf91ce789fb98e7262d41b8b0fd4c6883fa3",
+      "exit_code": 0,
+      "process_group_terminated": true,
+      "fence": 1,
+      "files_sha256": {
+        "paper.sqlite": "bbffd1a2ac7b93721ef43733f66cb774c8d7379b90638f9f72c0ea4ee7675e7b",
+        "report.json": "c928db2e7af5370541181f1a7a7d1993ba3a95d32e49c2f873fd3f1c695c803e",
+        "result.json": "31253764ad44004595bda959e13cb251fe4d4e3a82127e5700954ddf6aa8bfb4",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "paper_events": [
+        "paper_entry",
+        "paper_mark",
+        "paper_exit"
+      ],
+      "synthetic": true,
+      "mode": "SHADOW",
+      "score": "0.9150",
+      "receipt_sha256": "d2212efc56c360f04fd1c771348b87ef1712918c0a294646298db804c401ffc6"
+    },
+    {
+      "task_id": "research-001",
+      "correlation_id": "corr-research-001",
+      "pid": 11363,
+      "uid": 1000,
+      "worker_git_commit": "e199bf91ce789fb98e7262d41b8b0fd4c6883fa3",
+      "exit_code": 0,
+      "process_group_terminated": true,
+      "fence": 1,
+      "files_sha256": {
+        "paper.sqlite": "bbffd1a2ac7b93721ef43733f66cb774c8d7379b90638f9f72c0ea4ee7675e7b",
+        "report.json": "ad399a6285ca39a4ce911e9f748d18abd58c1e7ce40d17fa3a48653070b3e04c",
+        "result.json": "31253764ad44004595bda959e13cb251fe4d4e3a82127e5700954ddf6aa8bfb4",
+        "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "paper_events": [
+        "paper_entry",
+        "paper_mark",
+        "paper_exit"
+      ],
+      "synthetic": true,
+      "mode": "SHADOW",
+      "score": "0.9150",
+      "receipt_sha256": "6418a4f175780e2206a6aaabfd566830a2b21f0f1b64b3047bd25c22959c218f"
+    }
+  ],
+  "source_commit": "a1b4ded5c3210df6b72e9e61667e5d967dbba851",
+  "workers_manifest_sha256": "c015c71090efeb8c8af6444dc1d1677fa318ab089998cc2be7e68f390dbd3b87",
+  "new_sources_sha256": {
+    "src/dci/master/control_plane.py": "20957f5abbb5226082681e5922d0ba584a4060ecce90f6f811338320aed0dcd7",
+    "src/dci/master/runtime_cli.py": "d0041aadf42406f5d1793d34ca23f7b4bd09b68321da4bcdaaa9235a63121c1a",
+    "tools/shadow_research_entry.py": "63b0c32d3befb00b417712534520d50d8358fa1ab0178f17f0dd647ba81ba386",
+    "tools/prepare_shadow_research_worker.py": "3c14cbf9e575e0b137a35a20bf7da1aa9600cb4e12253d2800d16b3d67abcff5",
+    "tools/run_control_plane_workflow.py": "54d5b6996df2a11587cef001df09f89a4fcfb4e34d86d005cbad610a9473f95e"
+  },
+  "codex_dispatch_enabled": false,
+  "remote_delivery_enabled": false,
+  "services_installed": false,
+  "production_changes": false,
+  "live_trading": false
+}
