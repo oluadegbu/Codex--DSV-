@@ -1,8 +1,8 @@
 # DMB STATUS
 
 - Current development phase: P0 DCDL — A/B and offline C implemented; native D/E, unattended F and notification/onboarding G/H BLOCKED.
-- Last updated (UTC): 2026-11-29T09:55:52Z.
-- Current audited source baseline: 1cccc132554637bf2e56ea17e00d195ee5cb9d93 plus this additive DCDL milestone; exact publication SHA in Git history and closing readback.
+- Last updated (UTC): 2026-11-29T09:59:27Z.
+- Current audited development commit SHA: 5aee0a063d3e75c745b6729b93fa5d412fd5ce8b. This closing status/evidence-only commit is identified in Git history.
 - Branch: codex/dmb-ddb-v1; draft PR #3. PR #1 and main unchanged, no merge. DAT MT5 remains independently owned on draft PR #2.
 
 ## Completed tasks
@@ -40,5 +40,5 @@
 DCDL OFFLINE COORDINATION PASS; DMB LOCAL SHADOW PASS / FULL CERTIFICATION BLOCKED. No unattended runtime, production change, broker connection, financial/trading authority or live notification activated.
 
 ## Standing reporting
-Publish this STATUS to existing draft branch, verify ref and exact-commit bytes; interrupted write is incomplete until readback. Master target C:\\Directive\\MasterReports\\MASTER_STATUS.md; preserve existing content, dated backup and readback. Existing daily EOD about19:00 America/Toronto unchanged. Windows reporting outcome will be recorded only after actual write/readback; report delivery never implies worker readiness.
+Publish this STATUS to existing draft branch, verify ref and exact-commit bytes; interrupted write is incomplete until readback. Master target C:\\Directive\\MasterReports\\MASTER_STATUS.md; preserve existing content, dated backup and readback. Existing daily EOD about19:00 America/Toronto unchanged. Windows report update PASS at2026-11-29T09:59:27Z:10710bytes, SHA2567a938c018c751dd5c141e95dd5fdd13b7ec43fef8f8d5c234c5061129e90fe98. Prior preimage SHA2568e52fb5ec2728bc1b4c70957623779918a1845cdb44528f6b9b889aa19e62435 retained in timestamped backup; dated snapshot and independent readback verified, process exit0. Report delivery never implies worker readiness.
 
