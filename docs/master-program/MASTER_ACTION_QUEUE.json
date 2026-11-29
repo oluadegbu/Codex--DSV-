@@ -3,7 +3,7 @@
   "mode": "PROPOSED_PLANNING_ONLY",
   "dispatch_enabled": false,
   "source_baseline": "baa398bcce82d3c00dace61b6b647153308503de",
-  "updated_utc": "2026-11-29T08:33:22Z",
+  "updated_utc": "2026-11-29T09:53:35Z",
   "authority": "Standing safe offline development only; no new runtime activation",
   "count_scope": "66 enumerated remaining acceptance actions; not complete unknown external backlogs",
   "actions": [
@@ -652,17 +652,21 @@
       "owner": "DAT_MT5 engineering (role; no active worker assigned)",
       "priority": "P1",
       "dependencies": [],
-      "state": "READY_OFFLINE",
+      "state": "COMPLETE",
       "acceptance": "Versioned strategy parameters, explicit operator intent and account binding",
       "evidence": [
         {
           "url": "https://github.com/oluadegbu/Codex--DSV-/blob/5418c8322bdf3cd39ecbd0ed757977ae76b970a8/research/dat_mt5_edge/STATUS.md",
           "scope": "Published scoped baseline; not completion evidence"
+        },
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/f01df22f78e74f5c8f43b27fd5edd7fc6dff0fe8/research/dat_mt5_edge/operator_strategy/ARCHITECTURE.md",
+          "scope": "Verified published offline specification/source and acceptance cases.177 tests are published provenance, not rerun here; no native/broker authority."
         }
       ],
-      "next_action": "Perform bounded offline review: Specify operator-selected strategy contract",
+      "next_action": "Do not reassign completed offline contract scope; continue actual adapter integration and independent review under DAT_MT5-07",
       "approval_category": "EXISTING_OFFLINE",
-      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "last_verified_utc": "2026-11-29T09:55:52Z",
       "lane": "execution_engineering"
     },
     {
@@ -672,17 +676,21 @@
       "owner": "DAT_MT5 engineering (role; no active worker assigned)",
       "priority": "P1",
       "dependencies": [],
-      "state": "READY_OFFLINE",
+      "state": "COMPLETE",
       "acceptance": "Advisory research separated from mandatory authorization, hard limits and account isolation",
       "evidence": [
         {
           "url": "https://github.com/oluadegbu/Codex--DSV-/blob/5418c8322bdf3cd39ecbd0ed757977ae76b970a8/research/dat_mt5_edge/STATUS.md",
           "scope": "Published scoped baseline; not completion evidence"
+        },
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/f01df22f78e74f5c8f43b27fd5edd7fc6dff0fe8/research/dat_mt5_edge/operator_strategy/ARCHITECTURE.md",
+          "scope": "Verified published offline specification/source and acceptance cases.177 tests are published provenance, not rerun here; no native/broker authority."
         }
       ],
-      "next_action": "Perform bounded offline review: Specify intelligent assessment and mandatory risk boundary",
+      "next_action": "Do not reassign completed offline contract scope; continue actual adapter integration and independent review under DAT_MT5-07",
       "approval_category": "EXISTING_OFFLINE",
-      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "last_verified_utc": "2026-11-29T09:55:52Z",
       "lane": "execution_engineering"
     },
     {
@@ -1436,5 +1444,120 @@
       "last_verified_utc": "2026-11-29T08:33:22Z",
       "lane": "development"
     }
-  ]
+  ],
+  "program_priority": "P0_DCDL",
+  "coordination_milestones": [
+    {
+      "id": "DCDL-A",
+      "owner": "DMB engineering",
+      "priority": "P0",
+      "state": "OFFLINE_PASS",
+      "dependency": [],
+      "acceptance": "Existing planner/DDB reuse and explicit native gaps reviewed",
+      "evidence": "docs/DMB_CONTINUOUS_DEVELOPMENT_LOOP.md",
+      "next_action": "Retain stage boundaries",
+      "approval_category": "EXISTING_OFFLINE"
+    },
+    {
+      "id": "DCDL-B",
+      "owner": "DMB engineering",
+      "priority": "P0",
+      "state": "OFFLINE_PASS",
+      "dependency": [
+        "DCDL-A"
+      ],
+      "acceptance": "Two logical workers and three signed synthetic efforts; duplicate/restart/revocation cases pass",
+      "evidence": "docs/evidence/dcdl-20261129/CERTIFICATION.json",
+      "next_action": "Use independent actual native evidence for stage D",
+      "approval_category": "EXISTING_OFFLINE"
+    },
+    {
+      "id": "DCDL-C",
+      "owner": "DMB engineering",
+      "priority": "P0",
+      "state": "OFFLINE_PASS_EXTERNAL_BLOCKED",
+      "dependency": [
+        "DCDL-B"
+      ],
+      "acceptance": "Signed task-manifest binding, durable planner/outbox and readable projections; no trust activation",
+      "evidence": "src/dci/master/development_loop.py",
+      "next_action": "Prepare near-start claim/delivery reconciliation offline before real polling",
+      "approval_category": "EXISTING_OFFLINE"
+    },
+    {
+      "id": "DCDL-D",
+      "owner": "Restricted host / security owner",
+      "priority": "P0",
+      "state": "BLOCKED_APPROVAL",
+      "dependency": [
+        "DCDL-C"
+      ],
+      "acceptance": "Actual approved identity, OS isolation, native task contract and recovery evidence",
+      "evidence": "docs/DCDL_APPROVAL_PACKAGE.md",
+      "next_action": "Review pinned staged REQUEST-0011 package",
+      "approval_category": "NATIVE_CERTIFICATION"
+    },
+    {
+      "id": "DCDL-E",
+      "owner": "DMB engineering",
+      "priority": "P0",
+      "state": "BLOCKED_APPROVAL",
+      "dependency": [
+        "DCDL-D"
+      ],
+      "acceptance": "One genuine signed directive/native artifact/result/GitHub review cycle",
+      "evidence": "docs/DCDL_APPROVAL_PACKAGE.md",
+      "next_action": "After exact one-task grant only",
+      "approval_category": "NATIVE_EXECUTION"
+    },
+    {
+      "id": "DCDL-F",
+      "owner": "Host security owner",
+      "priority": "P0",
+      "state": "BLOCKED_APPROVAL",
+      "dependency": [
+        "DCDL-E"
+      ],
+      "acceptance": "Exact restricted task definition, remote auth and bounded unattended pilot with safe recovery",
+      "evidence": "docs/DCDL_APPROVAL_PACKAGE.md",
+      "next_action": "Resolve lease/start and runtime binding gaps before REQUEST-0009 final review",
+      "approval_category": "PERSISTENT_DEPLOYMENT"
+    },
+    {
+      "id": "DCDL-G",
+      "owner": "HEG / notification owner",
+      "priority": "P0",
+      "state": "BLOCKED_APPROVAL",
+      "dependency": [
+        "DCDL-C"
+      ],
+      "acceptance": "Approved real recipient/sender delivery, bounded retry and durable dedup; no reply-as-approval",
+      "evidence": "docs/DMB_CONTINUOUS_DEVELOPMENT_LOOP.md",
+      "next_action": "Verify existing route ownership without credential access or sending",
+      "approval_category": "EXTERNAL_PROVIDER"
+    },
+    {
+      "id": "DCDL-H",
+      "owner": "Portfolio engineering",
+      "priority": "P1",
+      "state": "BLOCKED_EVIDENCE",
+      "dependency": [
+        "DCDL-F"
+      ],
+      "acceptance": "Per-project reviewed scopes, separate carriers, native templates and access-denial evidence",
+      "evidence": "docs/DCDL_APPROVAL_PACKAGE.md",
+      "next_action": "Onboard only after each scope certification; DATI stays queued",
+      "approval_category": "PROJECT_ONBOARDING"
+    }
+  ],
+  "coordination_scope_note": "66 real baseline actions preserved; DCDL milestones additive. Synthetic completions do not satisfy real actions.",
+  "reconciliation_20261129": {
+    "DAT_MT5_status_commit": "f01df22f78e74f5c8f43b27fd5edd7fc6dff0fe8",
+    "published_implementation": "02a77870c6cb872d38e7ba6e9de650a8a6d68f11",
+    "enumerated_actions": 66,
+    "scoped_engineering_complete": 2,
+    "remaining_enumerated_actions": 64,
+    "unknown_external_backlogs": "UNVERIFIED",
+    "simulation_completed_real_actions": 0
+  }
 }

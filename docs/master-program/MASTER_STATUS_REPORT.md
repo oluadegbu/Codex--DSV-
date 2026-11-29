@@ -52,3 +52,11 @@ Each action in MASTER_ACTION_QUEUE.json requires its measurable acceptance, exac
 
 ## Reporting
 Root STATUS.md remains DMB's GitHub report. Windows target is C:\\Directive\\MasterReports\\MASTER_STATUS.md. Preserve existing sections and dated snapshots; append a scoped cycle update with compare-before-write, backup and readback. Existing Directive EOD Status automation was read, not changed: enabled daily about 19:00 America/Toronto; exact PR3/PR2 head reads and Windows-copy fallback are already specified. No successful future delivery is inferred; no run result exists yet. This interactive conversation is not the unattended supervisor.
+
+## P0 DCDL reconciliation — 2026-11-29T09:55:52Z (supersedes queue/next-task counts above)
+
+DCDL phasesA/B and offline C pass using existing planner, AtomicPeerStore and signed DDB;22 targeted tests, three signed synthetic efforts/two logical workers. Native and unattended remain BLOCKED. Exact-source evidence and consolidated next gates: ../DMB_CONTINUOUS_DEVELOPMENT_LOOP.md and ../DCDL_APPROVAL_PACKAGE.md. Simulation completes no real master actions.
+
+PR2 exact status head f01df22f78e74f5c8f43b27fd5edd7fc6dff0fe8 and published source/acceptance cases verify the scoped operator-strategy and advisory-risk engineering contracts. Published177-test provenance retained, not rerun here. DAT_MT5-09 and10 marked COMPLETE only for those offline contract scopes; no broker/native/live acceptance. Of66 enumerated real actions,2 scoped complete and64 remain, plus8 additive DCDL stage records. Actual unseen backlogs remain UNVERIFIED. Do not repeat the completed contracts; next MT5 work is independent review and actual adapter/control integration, while research qualification remains separate.
+
+Shortest next development: native delivery/claim timing reconciliation and bounded fixed-template onboarding offline; staged REQUEST-0011 native component evidence; one separately approved signed genuine cycle; exact lifecycle/carrier/notification approval and bounded pilot under REQUEST-0009. No native or persistent deployment command is issued while runtime/endpoint bindings are unknown. DATI stays queued; daily EOD unchanged.

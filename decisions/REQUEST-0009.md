@@ -214,3 +214,6 @@ persistent process, policy change or task activation is authorized by this updat
 
 Recommendation and rollback: `docs/DMB_DSV_REUSE_ASSESSMENT.md`.
 REQUEST-0009 remains WITHHELD; no new approval request replaces it.
+
+## DCDL offline integration — 2026-11-29
+See docs/DCDL_APPROVAL_PACKAGE.md and docs/DMB_CONTINUOUS_DEVELOPMENT_LOOP.md. Existing planner/signed DDB integration and two-worker synthetic coordination pass offline; no native execution, trust enrollment, notification or persistent grant. Original packages and quarantines preserved. Native task templates and delivery/claim timing require review: existing30-second execution lease cannot span420-second mailbox polling. This request remains WITHHELD; no approval inferred from tests, status or general autonomy.

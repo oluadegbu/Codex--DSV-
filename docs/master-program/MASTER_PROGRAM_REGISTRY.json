@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "kind": "PROPOSED_MASTER_REGISTRY_NOT_RUNTIME_POLICY",
-  "updated_utc": "2026-11-29T08:33:22Z",
+  "updated_utc": "2026-11-29T09:55:52Z",
   "runtime_registry_preserved": "portfolio/REGISTRY.v1.json",
   "active_workers_verified": 0,
   "full_unknown_backlogs": "UNVERIFIED",
@@ -82,8 +82,8 @@
     {
       "id": "DAT_MT5",
       "owner": "DAT_MT5 workstream (role; assignment unverified)",
-      "current_state": "SCOPED_OFFLINE_EVIDENCE_EXTERNAL_GATES_BLOCKED",
-      "enumerated_remaining_actions": 10,
+      "current_state": "VERIFIED_PUBLISHED_OFFLINE_CONTRACTS_NATIVE_BLOCKED",
+      "enumerated_remaining_actions": 8,
       "workspace": null,
       "repository": "oluadegbu/Codex--DSV-",
       "worker": null,
@@ -100,7 +100,12 @@
         "DAT_MT5-10"
       ],
       "operational_readiness": "NOT_CERTIFIED",
-      "live_authority": "NOT_GRANTED"
+      "live_authority": "NOT_GRANTED",
+      "scoped_completed_actions": [
+        "DAT_MT5-09",
+        "DAT_MT5-10"
+      ],
+      "evidence_commit": "f01df22f78e74f5c8f43b27fd5edd7fc6dff0fe8"
     },
     {
       "id": "DPM",
@@ -358,5 +363,14 @@
     "architecture_approval": "PRESERVED",
     "implementation": "UNVERIFIED"
   },
-  "excluded": "Unrelated Claude Hetzner project"
+  "excluded": "Unrelated Claude Hetzner project",
+  "dcdl": {
+    "priority": "P0",
+    "implementation": "OFFLINE_A_B_C_PASS",
+    "native": "BLOCKED",
+    "registry_actions": 66,
+    "verified_scoped_contracts_complete": 2,
+    "remaining_enumerated_actions": 64,
+    "unknown_external_backlogs": "UNVERIFIED"
+  }
 }

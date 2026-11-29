@@ -1,0 +1,245 @@
+[
+  {
+    "manifest": {
+      "acceptance": "Owner review records every project, unknown backlog and priority",
+      "action_id": "DMB-01",
+      "approval": "EXISTING_OFFLINE",
+      "branch": "codex/dmb-ddb-v1",
+      "dependencies": [],
+      "expires": 1600,
+      "limits": {
+        "cpu_seconds": 10,
+        "max_output_bytes": 1048576,
+        "max_seconds": 20,
+        "memory_mb": 256
+      },
+      "mode": "OFFLINE_SIMULATION",
+      "objective": "Reconcile owner and action scope",
+      "permitted_paths": [
+        "docs/master-program/"
+      ],
+      "policy_sha256": "7be39fdbee2eb998edad2cd96a504c549e11c48ebf4db19ab3beec5d8648bb98",
+      "project": "DMB",
+      "repository": "oluadegbu/Codex--DSV-",
+      "source_commit": "1111111111111111111111111111111111111111",
+      "source_report": "a8a62f468edc1be04369c90f29348b2f77d1d5965f2c8609e68b3688c1df369e",
+      "status_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status_sha256": "54879234b69f75809ac96c035ac2f9fc749d00cd7366a874eac4de55dc6a19b9",
+      "version": 1,
+      "worker_id": "dmb-development",
+      "workspace": "/tmp/tmpiubkjqdz/dmb-development"
+    },
+    "signed_directive": {
+      "version": 1,
+      "mode": "SHADOW",
+      "id": "directive-f5c14f2ae9cb1da54ec5cf18107b1d2a",
+      "role": "supervisor",
+      "sequence": 1,
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "issued_at": 1000,
+      "expires_at": 1900,
+      "policy_sha256": "7be39fdbee2eb998edad2cd96a504c549e11c48ebf4db19ab3beec5d8648bb98",
+      "kind": "DIRECTIVE",
+      "body": {
+        "directive_id": "dcdl-f5c14f2ae9cb1da54ec5cf18107b1d2a",
+        "task_id": "f5c14f2ae9cb1da54ec5cf18107b1d2ac032469cc9c7899d842adb7ce40de333",
+        "correlation_id": "f5c14f2ae9cb1da54ec5cf18107b1d2ac032469cc9c7899d842adb7ce40de333",
+        "template": "shadow_research",
+        "source_report": "a8a62f468edc1be04369c90f29348b2f77d1d5965f2c8609e68b3688c1df369e"
+      },
+      "content_sha256": "d40b6a3d2c03c158d17f592a23d28a8205994497f3d05b267a65705b561672a0",
+      "signature": "312a60f590ecc15c4d2bd52d4d30a7bff7bb5d9724a4ec1f9e928c826c12161f1d05c3c52d9d1b09a67755717d0f4d43f0e8c8ecf745c176ae80b959365ada0a"
+    },
+    "signed_synthetic_report": {
+      "version": 1,
+      "mode": "SHADOW",
+      "id": "report-dcdl-f5c14f2ae9cb1da54ec5cf18107b1d2a",
+      "role": "worker",
+      "sequence": 3,
+      "previous": "ea7b9c5db00e4e135dcffd13b7c0dd6b3778523872ea5e49b94bfd4544e67dd0",
+      "issued_at": 1000,
+      "expires_at": 1900,
+      "policy_sha256": "7be39fdbee2eb998edad2cd96a504c549e11c48ebf4db19ab3beec5d8648bb98",
+      "kind": "REPORT",
+      "body": {
+        "effort_id": "effort-dcdl-f5c14f2ae9cb1da54ec5cf18107b1d2a",
+        "directive_id": "dcdl-f5c14f2ae9cb1da54ec5cf18107b1d2a",
+        "task_id": "f5c14f2ae9cb1da54ec5cf18107b1d2ac032469cc9c7899d842adb7ce40de333",
+        "status": "SUCCEEDED",
+        "evidence": {
+          "kind": "VERIFIED_LOCAL_PAPER",
+          "scope_digest": "f5c14f2ae9cb1da54ec5cf18107b1d2ac032469cc9c7899d842adb7ce40de333",
+          "result_digest": "6ce817228f9da3a85dc2af04b8e3f7210b0a37faa64994c5ae351e01308b73dd",
+          "artifact_sha256": "7b534c645525736ebed25dd0317aa84505a1fa24cb677cbe343b65f4c113ed5d",
+          "git_commit": "1111111111111111111111111111111111111111",
+          "audit_valid": true,
+          "exit_code": 0
+        }
+      },
+      "content_sha256": "aa17fd846278c11ca52e6ba7d4a945d1dc7765270fc637b16f653d966ec0c76e",
+      "signature": "7819084ed360507f2f24d7fd35e2e788eb8fdd6ecf060eaf34f6e19c7ba951220740f7faff84d7bab9d454dcef1dc4dcc3ea58d0696f28a6d9bb4f838b45180f"
+    }
+  },
+  {
+    "manifest": {
+      "acceptance": "Versioned strategy parameters, explicit operator intent and account binding",
+      "action_id": "DAT_MT5-09",
+      "approval": "EXISTING_OFFLINE",
+      "branch": "research/dat-mt5-edge-phase1",
+      "dependencies": [],
+      "expires": 1600,
+      "limits": {
+        "cpu_seconds": 10,
+        "max_output_bytes": 1048576,
+        "max_seconds": 20,
+        "memory_mb": 256
+      },
+      "mode": "OFFLINE_SIMULATION",
+      "objective": "Specify operator strategy contract",
+      "permitted_paths": [
+        "research/dat_mt5_edge/"
+      ],
+      "policy_sha256": "128c71846e0491be6715368949b969e7676d4825867efa8c5b20e05ef9cc7fb9",
+      "project": "DAT_MT5",
+      "repository": "oluadegbu/Codex--DSV-",
+      "source_commit": "2222222222222222222222222222222222222222",
+      "source_report": "15067ebef5bcec93a2aa60bcfb4a7a53910fe50c98fcb134a667ad4bbee13333",
+      "status_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status_sha256": "54879234b69f75809ac96c035ac2f9fc749d00cd7366a874eac4de55dc6a19b9",
+      "version": 1,
+      "worker_id": "dat-mt5-development",
+      "workspace": "/tmp/tmpiubkjqdz/dat-mt5-development"
+    },
+    "signed_directive": {
+      "version": 1,
+      "mode": "SHADOW",
+      "id": "directive-57327695bcde328782ca71369214aa4b",
+      "role": "supervisor",
+      "sequence": 1,
+      "previous": "0000000000000000000000000000000000000000000000000000000000000000",
+      "issued_at": 1000,
+      "expires_at": 1900,
+      "policy_sha256": "128c71846e0491be6715368949b969e7676d4825867efa8c5b20e05ef9cc7fb9",
+      "kind": "DIRECTIVE",
+      "body": {
+        "directive_id": "dcdl-57327695bcde328782ca71369214aa4b",
+        "task_id": "57327695bcde328782ca71369214aa4b74802b958c2ce3b62812ae296405a2ba",
+        "correlation_id": "57327695bcde328782ca71369214aa4b74802b958c2ce3b62812ae296405a2ba",
+        "template": "shadow_research",
+        "source_report": "15067ebef5bcec93a2aa60bcfb4a7a53910fe50c98fcb134a667ad4bbee13333"
+      },
+      "content_sha256": "a72a6bbf0490c7cb9558d519b743f22a0fee7f1af65594e972942ecef1170b64",
+      "signature": "1486c6bd7df1485abf2b640b113cb8119f856367c649285d6f3c5941cdccbb1c3c5f221947cc33f722b7e8ed7c22b34778b62c69319750ef4c80818d66cb4906"
+    },
+    "signed_synthetic_report": {
+      "version": 1,
+      "mode": "SHADOW",
+      "id": "report-dcdl-57327695bcde328782ca71369214aa4b",
+      "role": "worker",
+      "sequence": 3,
+      "previous": "f23df537895ab966e992135bd6c0c0410100ae816c8d8406cf84ccce7223d782",
+      "issued_at": 1000,
+      "expires_at": 1900,
+      "policy_sha256": "128c71846e0491be6715368949b969e7676d4825867efa8c5b20e05ef9cc7fb9",
+      "kind": "REPORT",
+      "body": {
+        "effort_id": "effort-dcdl-57327695bcde328782ca71369214aa4b",
+        "directive_id": "dcdl-57327695bcde328782ca71369214aa4b",
+        "task_id": "57327695bcde328782ca71369214aa4b74802b958c2ce3b62812ae296405a2ba",
+        "status": "SUCCEEDED",
+        "evidence": {
+          "kind": "VERIFIED_LOCAL_PAPER",
+          "scope_digest": "57327695bcde328782ca71369214aa4b74802b958c2ce3b62812ae296405a2ba",
+          "result_digest": "215993a259527ac6317df2850780f68cee1b68a241e9aa61086426a3207bb95e",
+          "artifact_sha256": "665e94585911c40ee1818061eb2664ef5851435ec30d2364c02e13dc21ad6047",
+          "git_commit": "2222222222222222222222222222222222222222",
+          "audit_valid": true,
+          "exit_code": 0
+        }
+      },
+      "content_sha256": "a8082f4b5f5dc087b0d5e0b644149cc1d21ec2b9329331fa2382f32eb94009f8",
+      "signature": "52498a64b8477579ef56158cc79adc02827eaab15d2aafb1be1ea0bbfc5c1ff320bb7f86a770d68c7f05f11a8fb14222ba579c065158c918c5f6dc21d0579d01"
+    }
+  },
+  {
+    "manifest": {
+      "acceptance": "Advisory research separated from mandatory authorization, hard limits and account isolation",
+      "action_id": "DAT_MT5-10",
+      "approval": "EXISTING_OFFLINE",
+      "branch": "research/dat-mt5-edge-phase1",
+      "dependencies": [],
+      "expires": 1600,
+      "limits": {
+        "cpu_seconds": 10,
+        "max_output_bytes": 1048576,
+        "max_seconds": 20,
+        "memory_mb": 256
+      },
+      "mode": "OFFLINE_SIMULATION",
+      "objective": "Specify advisory and hard-risk boundary",
+      "permitted_paths": [
+        "research/dat_mt5_edge/"
+      ],
+      "policy_sha256": "128c71846e0491be6715368949b969e7676d4825867efa8c5b20e05ef9cc7fb9",
+      "project": "DAT_MT5",
+      "repository": "oluadegbu/Codex--DSV-",
+      "source_commit": "2222222222222222222222222222222222222222",
+      "source_report": "4c1eed1073eb724c974c13b22cc522f1f16af334c4d28b22ff0c8675061ac887",
+      "status_commit": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "status_sha256": "54879234b69f75809ac96c035ac2f9fc749d00cd7366a874eac4de55dc6a19b9",
+      "version": 1,
+      "worker_id": "dat-mt5-development",
+      "workspace": "/tmp/tmpiubkjqdz/dat-mt5-development"
+    },
+    "signed_directive": {
+      "version": 1,
+      "mode": "SHADOW",
+      "id": "directive-1efb89a753f5f48a9ebdd71d79bb5261",
+      "role": "supervisor",
+      "sequence": 3,
+      "previous": "eca2549d9e0c06500acd364868db903428e6c9c1160556d9fd910d256f6cf7b6",
+      "issued_at": 1000,
+      "expires_at": 1900,
+      "policy_sha256": "128c71846e0491be6715368949b969e7676d4825867efa8c5b20e05ef9cc7fb9",
+      "kind": "DIRECTIVE",
+      "body": {
+        "directive_id": "dcdl-1efb89a753f5f48a9ebdd71d79bb5261",
+        "task_id": "1efb89a753f5f48a9ebdd71d79bb526124b6dd186a43f93eab169c439cdbdf3c",
+        "correlation_id": "1efb89a753f5f48a9ebdd71d79bb526124b6dd186a43f93eab169c439cdbdf3c",
+        "template": "shadow_research",
+        "source_report": "4c1eed1073eb724c974c13b22cc522f1f16af334c4d28b22ff0c8675061ac887"
+      },
+      "content_sha256": "8aa64588dd39c980ee5521696b5e752d64ba3d913af5c04a9bed2b23ce2d5b0f",
+      "signature": "c09e0c6f9ad9e8452a8296c77f85226bb604bbabacb2023627a2694339707eb8bef0744c9640359a8f4e6dce6ca06256e880d039dccb6d62ea24043296d61503"
+    },
+    "signed_synthetic_report": {
+      "version": 1,
+      "mode": "SHADOW",
+      "id": "report-dcdl-1efb89a753f5f48a9ebdd71d79bb5261",
+      "role": "worker",
+      "sequence": 5,
+      "previous": "5a379eddf94d801827b60675bfb2f4cce85d290acc02a2a7281aebbc0d9f9a95",
+      "issued_at": 1000,
+      "expires_at": 1900,
+      "policy_sha256": "128c71846e0491be6715368949b969e7676d4825867efa8c5b20e05ef9cc7fb9",
+      "kind": "REPORT",
+      "body": {
+        "effort_id": "effort-dcdl-1efb89a753f5f48a9ebdd71d79bb5261",
+        "directive_id": "dcdl-1efb89a753f5f48a9ebdd71d79bb5261",
+        "task_id": "1efb89a753f5f48a9ebdd71d79bb526124b6dd186a43f93eab169c439cdbdf3c",
+        "status": "SUCCEEDED",
+        "evidence": {
+          "kind": "VERIFIED_LOCAL_PAPER",
+          "scope_digest": "1efb89a753f5f48a9ebdd71d79bb526124b6dd186a43f93eab169c439cdbdf3c",
+          "result_digest": "7f98e6599636da2f8d68769f071f37e737688c12fb2eb3e344f3c38a0384f599",
+          "artifact_sha256": "1cb17597c6afce2245844b72ce005c7dcb0dd778a7ddfe951cf942e4f0e853b1",
+          "git_commit": "2222222222222222222222222222222222222222",
+          "audit_valid": true,
+          "exit_code": 0
+        }
+      },
+      "content_sha256": "4abc1447949594a53b1262b02e4f0a0fb9b305f699881088b5d4fff5908cd59c",
+      "signature": "044a4d06f0be810863f2d85cf4ed20a72dec2e67cd069572a46b98f9dc71384e7c7d4851cfaa0b877e4732e124ce0db513726ae84d4e3f81075ac814ad50570b"
+    }
+  }
+]
