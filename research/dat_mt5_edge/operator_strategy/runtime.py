@@ -32,18 +32,21 @@ def integer(value, lo, hi):
         raise Blocked('integer out of bounds')
 
 
-def operand(o):
-    fields(o, 'timeframe field period')
+def operand(o, schema='DAT_OPERATOR_STRATEGY_V1'):
+    fields(o, 'timeframe field period warmup_bars' if schema=='DAT_OPERATOR_STRATEGY_V2' else 'timeframe field period')
     if type(o['timeframe']) is not int or o['timeframe'] not in FRAMES or o['field'] not in ('close','sma','ema'):
         raise Blocked('unsupported timeframe/indicator')
     integer(o['period'], 1, 200)
     if o['field'] == 'close' and o['period'] != 1:
         raise Blocked('close has period one')
+    if schema=='DAT_OPERATOR_STRATEGY_V2':
+        integer(o['warmup_bars'],o['period'],1000)
+        if o['field'] in ('close','sma') and o['warmup_bars']!=o['period']:raise Blocked('fixed close/SMA window required')
 
 
-def condition(c):
+def condition(c, schema='DAT_OPERATOR_STRATEGY_V1'):
     fields(c, 'left op right')
-    operand(c['left']); operand(c['right'])
+    operand(c['left'],schema); operand(c['right'],schema)
     if c['op'] not in ('GT','LT'):
         raise Blocked('unsupported comparison')
 
@@ -64,7 +67,7 @@ def load_strategy(raw):
         raise Blocked('strategy payload size/type')
     c = json.loads(raw, object_pairs_hook=unique, parse_constant=lambda _: (_ for _ in ()).throw(Blocked('nonfinite JSON')))
     fields(c, 'schema id version enabled research_status instruments session entries exits risk management intelligence')
-    if c['schema'] != 'DAT_OPERATOR_STRATEGY_V1' or type(c['enabled']) is not bool or c['research_status'] not in LABELS:
+    if c['schema'] not in ('DAT_OPERATOR_STRATEGY_V1','DAT_OPERATOR_STRATEGY_V2') or type(c['enabled']) is not bool or c['research_status'] not in LABELS:
         raise Blocked('schema/status/enable')
     if type(c['id']) is not str or not re.fullmatch(r'[A-Za-z0-9_-]{1,24}', c['id']):
         raise Blocked('strategy identity')
@@ -85,9 +88,9 @@ def load_strategy(raw):
         if type(e['side']) is not int or e['side'] not in (-1,1) or e['side'] in seen: raise Blocked('entry direction')
         seen.add(e['side'])
         if type(e['all']) is not list or not 1 <= len(e['all']) <= 8: raise Blocked('conditions')
-        for rule in e['all']: condition(rule)
+        for rule in e['all']: condition(rule,c['schema'])
     if type(c['exits']) is not list or len(c['exits']) > 8: raise Blocked('exits')
-    for rule in c['exits']: condition(rule)
+    for rule in c['exits']: condition(rule,c['schema'])
     r=c['risk'];fields(r,'max_risk stop_ticks target_ticks signal_life_ms')
     positive(r['max_risk']);integer(r['stop_ticks'],1,100000);integer(r['target_ticks'],1,100000);integer(r['signal_life_ms'],1,30000)
     m=c['management'];fields(m,'break_even_trigger_ticks trailing_trigger_ticks trailing_distance_ticks')
@@ -121,6 +124,10 @@ class Observation:
 def value(o, bars, now):
     series=bars.get(o['timeframe'])
     if type(series) is not tuple or not o['period'] <= len(series) <= 1000: raise Blocked('missing/bounded indicator history')
+    if 'warmup_bars' in o:
+        operand(o,'DAT_OPERATOR_STRATEGY_V2')
+        if len(series)<o['warmup_bars']:raise Blocked('fixed warmup incomplete')
+        series=series[-o['warmup_bars']:]
     frame=o['timeframe']*1000
     previous=None
     closes=[]
@@ -187,6 +194,15 @@ class OperatorRuntime:
         # Reparse to reject hand-constructed Strategy objects or inconsistent hashes.
         parsed=load_strategy(strategy.definition.encode())
         if parsed != strategy: raise Blocked('definition integrity')
+        # Full definition identity cannot be reused under the same operator ID/version.
+        c=parsed.config;key=c['id']+':'+str(c['version'])
+        with controller.store.db:
+            definitions=controller.store.get('operator_definitions') or {}
+            if key in definitions and definitions[key]!=parsed.digest:raise Blocked('immutable strategy version reused with different definition')
+            if key not in definitions:
+                definitions[key]=parsed.digest
+                controller.store.put('operator_definitions',definitions)
+                controller.store.event('OPERATOR_DEFINITION_REGISTERED',{'strategy_id':c['id'],'version':c['version'],'definition_sha256':parsed.digest})
         self.controller=controller; self.strategy=parsed
 
     def set_enabled(self, enabled):
@@ -212,6 +228,12 @@ class OperatorRuntime:
 
     def enter(self, now, bars, observations, *, requested_multiplier='1'):
         c=self._context(now,bars);assessment=assess(self.strategy,observations,now,requested_multiplier)
+        # Validate all configured entry operands before Boolean short-circuiting.
+        for e in c['entries']:
+            for r in e['all']:
+                for leg in ('left','right'):
+                    if c['schema']=='DAT_OPERATOR_STRATEGY_V1' and r[leg]['field']=='ema':raise Blocked('new EMA entries require V2 fixed warmup; retain V1 for original-position management')
+                    value(r[leg],bars,now)
         sides=[e['side'] for e in c['entries'] if all(matches(r,bars,now) for r in e['all'])]
         if len(sides)!=1: raise Blocked('no unambiguous entry')
         q=self.controller._fresh(now);side=sides[0];tick=self.controller.broker.contract.tick_size

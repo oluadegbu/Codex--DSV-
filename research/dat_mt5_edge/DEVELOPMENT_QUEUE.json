@@ -2,7 +2,7 @@
   "schema": "DAT_MT5_LOCAL_DEVELOPMENT_QUEUE_V1",
   "informational_local_planning_only": true,
   "authority_source": "Explicit user offline development directive; not this JSON or Markdown",
-  "as_of_utc": "2026-11-29T09:49:10Z",
+  "as_of_utc": "2026-11-29T11:06:48Z",
   "batch_limit_actions": 3,
   "native_worker_activated": false,
   "actions": [
@@ -87,7 +87,7 @@
       "objective": "Review operator rule semantics, fixed indicator warmup and original-version position ownership",
       "priority": "P0",
       "dependencies": [],
-      "state": "READY",
+      "state": "COMPLETE",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",
@@ -101,8 +101,12 @@
       ],
       "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
       "estimated_effort": "1-2 focused offline cycles",
-      "next_executable_action": "Review operator rule semantics, fixed indicator warmup and original-version position ownership",
-      "evidence": []
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "operator_strategy/runtime.py",
+        "operator_strategy/test_semantics_v2.py",
+        "development/results/batch_0002.json"
+      ]
     },
     {
       "action_id": "DAT_MT5_DEV_0005",
@@ -111,7 +115,7 @@
       "dependencies": [
         "DAT_MT5_DEV_0004"
       ],
-      "state": "QUEUED",
+      "state": "COMPLETE",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",
@@ -125,8 +129,12 @@
       ],
       "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
       "estimated_effort": "1-2 focused offline cycles",
-      "next_executable_action": "Define trusted context units/provenance/clock/quality contracts and adverse MODE B/C fixtures",
-      "evidence": []
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "operator_strategy/context.py",
+        "operator_strategy/test_context.py",
+        "development/results/batch_0002.json"
+      ]
     },
     {
       "action_id": "DAT_MT5_DEV_0006",
@@ -135,7 +143,7 @@
       "dependencies": [
         "DAT_MT5_DEV_0003"
       ],
-      "state": "READY",
+      "state": "COMPLETE",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",
@@ -149,8 +157,12 @@
       ],
       "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
       "estimated_effort": "1-2 focused offline cycles",
-      "next_executable_action": "Reconcile synthetic order/deal/position snapshots with partial-fill risk and protective-stop obligations",
-      "evidence": []
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "operator_strategy/snapshots.py",
+        "operator_strategy/test_snapshots.py",
+        "development/results/batch_0002.json"
+      ]
     },
     {
       "action_id": "DAT_MT5_DEV_0007",
@@ -159,7 +171,7 @@
       "dependencies": [
         "DAT_MT5_DEV_0006"
       ],
-      "state": "QUEUED",
+      "state": "READY",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",
@@ -183,7 +195,7 @@
       "dependencies": [
         "DAT_MT5_DEV_0006"
       ],
-      "state": "QUEUED",
+      "state": "READY",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",
@@ -231,7 +243,7 @@
       "dependencies": [
         "DAT_MT5_DEV_0006"
       ],
-      "state": "QUEUED",
+      "state": "READY",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",

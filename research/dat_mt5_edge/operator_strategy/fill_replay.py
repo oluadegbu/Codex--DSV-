@@ -9,10 +9,15 @@ from operator_strategy.adapter_events import reconcile_events
 
 
 class FillReplay:
-    def __init__(self,path,intent,*,initialize=False):
+    def __init__(self,path,intent,*,initialize=False,owner_digest=None):
         reconcile_events(intent,())
         self.intent=dict(intent)
-        self.store=Ledger(path,{'role':'OFFLINE_PARTIAL_FILL_REPLAY','intent':intent},initialize)
+        binding={'role':'OFFLINE_PARTIAL_FILL_REPLAY','intent':intent}
+        if owner_digest is not None:
+            if type(owner_digest) is not str or len(owner_digest)!=64 or any(x not in '0123456789abcdef' for x in owner_digest):raise Blocked('explicit reviewed owner digest required')
+            binding['owner_digest']=owner_digest
+        self.owner_digest=owner_digest
+        self.store=Ledger(path,binding,initialize)
         if self.store.was_new:
             with self.store.db:
                 self.store.put('events',[])
