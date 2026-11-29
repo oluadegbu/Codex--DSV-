@@ -1,14 +1,23 @@
 # DAT MT5 — STATUS
 
-- Current development phase: Operator-directed strategy architecture revision implemented offline; historical-data Phase 6.7 BLOCKED; Phase 7.1 broker preflight operational evidence pending.
-- Last updated (UTC): 2026-11-29T08:11:59Z.
-- Current implementation commit SHA: `5418c8322bdf3cd39ecbd0ed757977ae76b970a8`.
+- Current development phase: Operator-directed execution architecture and offline event-contract development; VPS access restored, historical-data audit BLOCKED on restricted foreground worker; broker preflight evidence pending.
+- Last updated (UTC): 2026-11-29T08:34:03Z.
+- Current implementation commit SHA: `02a77870c6cb872d38e7ba6e9de650a8a6d68f11`.
 - Reporting commit: this file's latest Git history entry (documentation-only successor to the implementation commit).
 - Repository / branch: oluadegbu/Codex--DSV- / research/dat-mt5-edge-phase1.
 - Publication: existing draft PR #2 only; unmerged.
 
+## Fresh VPS / restricted-worker findings
+
+- Remote registry Online; bounded filesystem and metadata commands successfully responded on 2026-11-29. Authorized source directory accessible; separately reported master-status file exists and was not read or modified.
+- Management executor reports Administrator and administrator-group membership. Approved research account enabled, not a direct Administrators member, existing session disconnected. Its effective token, integrity, source read-only ACLs, dependencies and containment remain unverified.
+- Source depth-one metadata listing: 36 files and 12 directories. No market-data rows inspected; names are discovery hints, not verified symbols/timeframes/coverage. No nested census or privileged dataset processing performed.
+- Interface has no user/session selector; no session switch, impersonation, privilege expansion or elevated audit fallback. Initial nested-shell diagnostic had a parser error; corrected direct-shell metadata diagnostic succeeded. No restricted audit run.
+- Existing audit/launcher/RUN Git blobs unchanged. [Consolidated operator handoff](phase6_7/RESTRICTED_HANDOFF_2026_11_29.md) reuses the original complete command.
+
 ## Completed tasks
 
+- Added a pure offline ACK/partial-fill/full-fill/rejection/cancellation evidence reducer with 12 acceptance tests. It is not integrated into the atomic simulator or actual broker transport, grants no authority and never authorizes submission retries.
 - Audited the existing fixture controller, research gate, strategy definitions and preflight boundary. Found no profitability-certification check in execution admission; preserved security and research gates.
 - Revised architecture: operator strategy choice, operating authority, hard risk admission and research claims are independent decisions. An unvalidated strategy may run in an otherwise authorized mode.
 - Added bounded strict-JSON versioned operator definitions, exact-hash selection, long/short indicator/rule and multi-timeframe conditions, sessions/instruments, protective/rule exits and persistent entry enable/disable.
@@ -19,13 +28,13 @@
 
 ## Test results
 
-- **165 passed: 38 new operator acceptance tests plus all 127 existing regressions.**
-- Two complete final runs produced identical result JSON SHA256 `db16a96a46a39a2e7ba8f093ec00e31f605e3f1bea60847997713aaf7535586d`.
-- Evidence: [current results](operator_strategy/results/offline_verification.json). Reproduce: `python -m operator_strategy.certify` from research/dat_mt5_edge.
-- Verified unvalidated strategy execution, invalid-config rejection, risk cap/drawdown and other hard gates, reduction bounds, duplicate/restart/owned-exit handling, separate research eligibility and DEMO/live rejection.
-- Synthetic engineering tests only: no market edge, calibrated intelligence, native EX5 compile or broker execution certification.
-- Earlier 88/127-test certificates remain immutable evidence for their earlier revisions, not regenerated as current certificates.
-- Transferred archive: 0 datasets inspected/certified; actual coverage and blocked-file count UNKNOWN.
+- **177 passed: 12 new event-contract tests plus all 165 previous checks.**
+- Two complete final runs produced identical new result JSON SHA256 `25aae1b40ed1bc4fcb355a3b50705b562dc3f38a4d24a542d5a743200e1fbde4`.
+- [Current additive evidence](operator_strategy/results/adapter_verification.json); reproduce: `python -m operator_strategy.certify_events`.
+- Verified cumulative partial fills, async rejection, cancellation retaining filled exposure, exact replay, conflict/identity/quantity rejection, missing acknowledgements, gap handling and late-fill quarantine. No result permits submit/retry or authenticates broker state.
+- All prior source/results preserved in this cycle except this status documentation. Earlier 165-test certificate remains byte-for-byte unchanged; no old certificate regenerated.
+- Transferred archive: 0 datasets content-inspected/certified. Metadata entry counts are not certified dataset counts; actual coverage, rights and blocked dataset count remain UNKNOWN.
+- Native MQL5/Windows launcher compilation/runtime and actual broker execution remain unverified.
 
 ## Outstanding tasks
 
@@ -37,7 +46,7 @@
 
 ## Blockers
 
-- Last actual VPS observation: 2026-11-08 Offline. Not rechecked during this offline architecture cycle; no restricted audit outputs returned.
+- Connectivity blocker resolved by fresh 2026-11-29 responses. Restricted execution still BLOCKED: standard-user session disconnected, no supported interface selector or verified foreground preflight/census output.
 - No certified transferred historical dataset or qualifying edge. This blocks certified market research claims, **not universal operator strategy selection or continued synthetic engine development**.
 - No actual reviewed broker order adapter, authenticated operational approval path, account/isolation proof or independent watchdog.
 - New fixture policy/state rejects old journals deliberately. Preserve them; no automatic migration/reset/rewriting.
@@ -53,20 +62,26 @@
 
 ## Next executable action
 
-Independently review this operator-strategy/controller change and expand offline adapter-semantic fixtures. In parallel, operator runs the unchanged [Phase 6.6S foreground command](phase6_6s/RUN.md) under the approved non-admin session and returns private preflight/census outputs. Stop at failed controls; no Administrator workload fallback. No dependency on DMB, DSV, OpenClaw, ChatGPT, Desktop Commander or Temporal is added to engine runtime.
+**One consolidated human intervention:** resume the existing approved standard-user session through the normal authorized interactive route; run the one complete block in [Phase 6.6S RUN.md](phase6_6s/RUN.md) from non-elevated PowerShell; return launch-result.json and inventory_summary.json privately, or the exact preflight failure. No passwords/new credentials, Administrator workload, runas, policy bypass, permission change, installation or service requested. Default census is not coverage certification. This is the existing authorized foreground route, not a new trading-approval request.
+
+After valid outputs: validate worker controls, review bounded pre-holdout EURUSD schema/clock/provenance/rights and reuse existing compatible CSV/GZIP audit. In parallel, independently review the new offline event contract and expand order/deal/position snapshot and partial-position protection fixtures. Historical validation does not block this engine development.
 
 ## Engineering and operational readiness
 
-- Offline operator-directed fixture execution: verified by 165 tests within declared synthetic full-fill model.
+- Offline operator-directed fixture execution: verified by the retained suites; new pure event-contract prototype adds partial/async evidence tests, but does not change the full-fill simulator.
 - Strategy validation: advisory evidence for choice; certification still mandatory for any validated-edge/profitability claim.
 - Intelligent assist: bounded supplied-observation filters/reductions implemented; real intelligence/calibration unavailable.
 - Historical research: BLOCKED awaiting actual restricted data inspection and rights evidence.
 - Broker connection / DEMO order readiness: NO-GO; Gate A/B prerequisites and separate approvals outstanding.
 - Live operation: PROHIBITED. No profitability or operational go-live date claimed.
 - Timelines: see [conditional roadmap](operator_strategy/ROADMAP.md); access/review/adapter evidence gates prevent a credible broker-ready calendar date.
-- This cycle: nine new operator files, scoped fixture controller extensions and this status update only; main, DMB PR #1, production, permissions, credentials, services and holdouts untouched.
+- This cycle: seven additive event-contract/recovery artifacts and this status update only. All 157 baseline blobs preserved before the status update; 156 remain unchanged afterward. No controller/runtime, old certificate, main, DMB PR #1, production, permissions, credentials, service or holdout modification.
 
 ## Evidence
+
+- [Latest event-contract report](operator_strategy/ADAPTER_EVENTS_REPORT.md)
+- [Fresh aggregate connectivity evidence](phase6_7/CONNECTIVITY_RECOVERY_2026_11_29.json)
+- [Single restricted-worker handoff](phase6_7/RESTRICTED_HANDOFF_2026_11_29.md)
 
 - [Revised architecture and dependency audit](operator_strategy/ARCHITECTURE.md)
 - [Implementation and test report](operator_strategy/REPORT.md)
