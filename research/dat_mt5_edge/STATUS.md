@@ -1,76 +1,79 @@
 # DAT MT5 — STATUS
 
-- Current development phase: Phase 6.7 historical-data certification BLOCKED; Phase 7.1 offline read-only DEMO preflight preparation complete, operational verification pending.
-- Last updated (UTC): 2026-11-29T07:43:18Z.
-- Repository: oluadegbu/Codex--DSV-.
-- Authorized draft branch: research/dat-mt5-edge-phase1; draft PR #2, unmerged.
-- Current assessed development commit SHA: `ad80da7c5b076e75c37103df907ca97330e63a83`.
-- Reporting commit: the commit containing this STATUS.md; its SHA is available in this file's Git history. The assessed SHA above identifies the implementation/evidence baseline before this documentation-only update.
+- Current development phase: Operator-directed strategy architecture revision implemented offline; historical-data Phase 6.7 BLOCKED; Phase 7.1 broker preflight operational evidence pending.
+- Last updated (UTC): 2026-11-29T08:11:59Z.
+- Current implementation commit SHA: `5418c8322bdf3cd39ecbd0ed757977ae76b970a8`.
+- Reporting commit: this file's latest Git history entry (documentation-only successor to the implementation commit).
+- Repository / branch: oluadegbu/Codex--DSV- / research/dat-mt5-edge-phase1.
+- Publication: existing draft PR #2 only; unmerged.
 
 ## Completed tasks
 
-- Prepared and published the existing Phase 6.6 audit and Phase 6.6S restricted foreground launcher; published hashes verified during Phase 6.7.
-- Published all nine Phase 6.7 inventory, coverage, certification/readiness, provenance, blocker, recommendation and DMB handoff artifacts.
-- Prepared Phase 7.0 offline simulated order lifecycle and Phase 7.1 one-shot read-only preflight source, offline validator and separate Gate A / Gate B approval packages.
-- User-designated server: VantageMarkets-Demo. This designation does not authorize connection.
-- Reviewed current PR metadata and complete recursive tree for this status update. No existing STATUS.md or AGENTS.md was found on the draft branch; this file establishes the project status location.
-- Preserved prior code, frozen research/results, journals, risk controls and sealed holdout.
+- Audited the existing fixture controller, research gate, strategy definitions and preflight boundary. Found no profitability-certification check in execution admission; preserved security and research gates.
+- Revised architecture: operator strategy choice, operating authority, hard risk admission and research claims are independent decisions. An unvalidated strategy may run in an otherwise authorized mode.
+- Added bounded strict-JSON versioned operator definitions, exact-hash selection, long/short indicator/rule and multi-timeframe conditions, sessions/instruments, protective/rule exits and persistent entry enable/disable.
+- Implemented offline MODE A advisory behavior, recommended default MODE B filters/approved reductions and MODE C exact approved-universe selection using supplied evidence. Missing confidence stays unknown.
+- Reused existing controller/broker/journals/risk/reconciliation. Added reduction-only intent cap, journalled owned rule close and independent persistent synthetic peak-equity drawdown protection.
+- Published revised architecture, dependency audit, roadmap with conditional estimates, disabled example, acceptance tests and reproducible certificate.
+- Preserved historical research, original strategy definitions, frozen results, old certificates, Phase 7.1/Gate A/B source and sealed holdout. No trading authority granted.
 
 ## Test results
 
-- Previously recorded Phase 7.0: 88 offline tests passed across two reproducible runs.
-- Previously recorded Phase 7.1: 127 offline tests passed (39 new plus 88 regressions), two byte-identical result files; SHA256 `f2fa999d0b9e3fd7ee258f18af4a649729f663dd12a9a06cb043bb7477783df8`.
-- These are historical published results, not tests rerun during this documentation-only cycle.
-- Native MQL5 compilation, EX5 review, Windows launcher execution and broker runtime remain unverified.
-- Transferred archive: 0 datasets inspected, 0 PASS, 0 CONDITIONAL, 0 demonstrated FAIL. Archive workflow BLOCKED; actual blocked dataset/file count UNKNOWN. No coverage or profitability claim.
-- Status publication verification: confirm exact published file contents, sole added path, and continued draft/unmerged PR state.
+- **165 passed: 38 new operator acceptance tests plus all 127 existing regressions.**
+- Two complete final runs produced identical result JSON SHA256 `db16a96a46a39a2e7ba8f093ec00e31f605e3f1bea60847997713aaf7535586d`.
+- Evidence: [current results](operator_strategy/results/offline_verification.json). Reproduce: `python -m operator_strategy.certify` from research/dat_mt5_edge.
+- Verified unvalidated strategy execution, invalid-config rejection, risk cap/drawdown and other hard gates, reduction bounds, duplicate/restart/owned-exit handling, separate research eligibility and DEMO/live rejection.
+- Synthetic engineering tests only: no market edge, calibrated intelligence, native EX5 compile or broker execution certification.
+- Earlier 88/127-test certificates remain immutable evidence for their earlier revisions, not regenerated as current certificates.
+- Transferred archive: 0 datasets inspected/certified; actual coverage and blocked-file count UNKNOWN.
 
 ## Outstanding tasks
 
-- Obtain real restricted-worker identity/integrity, read-only source permissions, Python/dependency and bounded-resource preflight evidence.
-- Obtain actual census and reviewed pre-holdout schema/timezone evidence; inspect EURUSD M1 first, then GBPUSD, Gold, crypto and futures where available.
-- Establish actual dates/rows, duplicates, OHLC validity, calendar/DST gaps, quote side, volume semantics, specifications, costs, provenance and intended-use rights.
-- Preserve previously evaluated periods and sealed 2026 holdout; define chronological independent partitions only after certification permits.
-- Complete private demo account/server/terminal/build/symbol allowlist, independent investor-role/isolation evidence and source/EX5 review before requesting Gate A.
-- Implement and independently review actual broker order-adapter semantics and operational controls before any future Gate B proposal.
+- Independent review of rule semantics, indicator warmup, version/position ownership, fixture policy changes and remaining real adapter requirements.
+- Extend offline partial/async fills, margin/currency conversion, netting/hedging and watchdog/flat-proof semantics before real execution work.
+- Supply trusted contextual evidence adapters, units/encoding and selection policy; a numeric observation/evidence reference alone is not independent provenance or calibrated confidence.
+- Obtain restricted foreground-worker preflight/census outputs; then review EURUSD M1 schema/timezone, actual coverage, quality, costs, provenance and research rights. No optimization before eligible data.
+- Complete private designated-demo identity/build/symbol/investor/isolation manifest and native source/EX5 review for Gate A.
 
 ## Blockers
 
-- Last actual VPS check (2026-11-08): device registry Offline; bounded directory request returned no online device. Connectivity has NOT been rechecked in this status-only cycle.
-- No verified restricted worker or returned foreground audit output.
-- No transferred dataset independently certified; provenance, rights and coverage unresolved.
-- No verified native compilation, real investor-role/account isolation or connected preflight.
-- Earlier zero certified qualifying edge candidates remains unchanged.
+- Last actual VPS observation: 2026-11-08 Offline. Not rechecked during this offline architecture cycle; no restricted audit outputs returned.
+- No certified transferred historical dataset or qualifying edge. This blocks certified market research claims, **not universal operator strategy selection or continued synthetic engine development**.
+- No actual reviewed broker order adapter, authenticated operational approval path, account/isolation proof or independent watchdog.
+- New fixture policy/state rejects old journals deliberately. Preserve them; no automatic migration/reset/rewriting.
+- MODE B/C contextual inputs and score references are offline trusted fixtures, not live feeds or independently authenticated market intelligence.
 
 ## Human approvals required
 
-- No additional approval needed for the already authorized existing standard-user foreground audit, provided all original preflight controls pass.
-- Any new permission, installation, credential enrollment, paid acquisition or persistent deployment requires separate approval; no such change is proposed here.
-- Gate A: separate explicit approval for one bounded read-only demo connection, only after private identity/isolation and native artifact review.
-- Gate B: separate explicit bounded demo-order approval after Gate A evidence and independent execution-control verification; Gate A does not grant Gate B authority.
-- No live trading authorization. No MT5 startup, broker connection, credentials, orders or SHADOW activation authorized by this status report.
+- No new approval needed for authorized offline code/tests or existing standard-user foreground audit when original preflight controls pass.
+- Gate A remains separately unapproved: one bounded read-only demo session only after exact private identity/role/isolation and native artifact review.
+- Gate B remains separately unapproved: fresh bounded demo-order approval only after reviewed Gate A evidence and real execution safety certification.
+- No live trading, MT5 startup, broker connection, credential enrollment/access, production deployment, permission change, paid acquisition or SHADOW activation authorized here.
+- Any new installation, permissions, credentials or persistent service requires separate approval; none performed.
 
 ## Next executable action
 
-Operator runs the unchanged complete command in [Phase 6.6S RUN.md](phase6_6s/RUN.md) from the existing approved non-admin session. Return preflight and census outputs privately. Stop on any failed token, ACL, dependency or containment control; never substitute Administrator processing. Default census alone does not certify historical coverage. Once outputs arrive, validate them and review the EURUSD schema under the same restricted controls.
+Independently review this operator-strategy/controller change and expand offline adapter-semantic fixtures. In parallel, operator runs the unchanged [Phase 6.6S foreground command](phase6_6s/RUN.md) under the approved non-admin session and returns private preflight/census outputs. Stop at failed controls; no Administrator workload fallback. No dependency on DMB, DSV, OpenClaw, ChatGPT, Desktop Commander or Temporal is added to engine runtime.
 
 ## Engineering and operational readiness
 
-- Offline engineering: simulated lifecycle and read-only preflight preparation supported by published deterministic fixture tests.
-- Historical research readiness: BLOCKED pending actual restricted inspection, quality and rights evidence.
-- Broker-connected operational readiness: NO-GO; Gate A not approved and required independent evidence incomplete.
-- Demo order execution: NO-GO; Gate B not approved. Live trading prohibited.
-- No profitability, strategy promotion or certified edge established.
-- This cycle changes documentation only. No main merge, DMB PR #1 edit, production/permission/credential/service change, source-data or sealed-holdout access.
+- Offline operator-directed fixture execution: verified by 165 tests within declared synthetic full-fill model.
+- Strategy validation: advisory evidence for choice; certification still mandatory for any validated-edge/profitability claim.
+- Intelligent assist: bounded supplied-observation filters/reductions implemented; real intelligence/calibration unavailable.
+- Historical research: BLOCKED awaiting actual restricted data inspection and rights evidence.
+- Broker connection / DEMO order readiness: NO-GO; Gate A/B prerequisites and separate approvals outstanding.
+- Live operation: PROHIBITED. No profitability or operational go-live date claimed.
+- Timelines: see [conditional roadmap](operator_strategy/ROADMAP.md); access/review/adapter evidence gates prevent a credible broker-ready calendar date.
+- This cycle: nine new operator files, scoped fixture controller extensions and this status update only; main, DMB PR #1, production, permissions, credentials, services and holdouts untouched.
 
 ## Evidence
 
-- [Phase 6.7 data-quality report](phase6_7/DATA_QUALITY_REPORT.md)
-- [Phase 6.7 certification matrix](phase6_7/DATASET_CERTIFICATION_MATRIX.json)
-- [Phase 6.7 blockers](phase6_7/RESEARCH_BLOCKERS.md)
-- [Phase 7.1 report](phase71/REPORT.md)
-- [Phase 7.1 offline results](phase71/results/offline_verification.json)
-- [Gate A approval draft](phase71/GATE_A_APPROVAL_DRAFT.md)
+- [Revised architecture and dependency audit](operator_strategy/ARCHITECTURE.md)
+- [Implementation and test report](operator_strategy/REPORT.md)
+- [Updated execution roadmap](operator_strategy/ROADMAP.md)
+- [Offline verification](operator_strategy/results/offline_verification.json)
+- [Historical-data blockers](phase6_7/RESEARCH_BLOCKERS.md)
+- [Separate Gate A draft](phase71/GATE_A_APPROVAL_DRAFT.md)
 - [Separate Gate B requirements](phase71/GATE_B_REQUIREMENTS.md)
 
-Maintain this designated STATUS.md at the end of subsequent development cycles on the existing authorized draft branch.
+Maintain this designated STATUS.md after every subsequent development cycle on the existing authorized draft branch.
