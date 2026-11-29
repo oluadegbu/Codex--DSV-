@@ -1,11 +1,20 @@
 # DAT MT5 — STATUS
 
 - Current development phase: Operator-directed execution architecture and offline event-contract development; VPS access restored, historical-data audit BLOCKED on restricted foreground worker; broker preflight evidence pending.
-- Last updated (UTC): 2026-11-29T08:34:03Z.
+- Last updated (UTC): 2026-11-29T09:39:02Z.
 - Current implementation commit SHA: `02a77870c6cb872d38e7ba6e9de650a8a6d68f11`.
 - Reporting commit: this file's latest Git history entry (documentation-only successor to the implementation commit).
 - Repository / branch: oluadegbu/Codex--DSV- / research/dat-mt5-edge-phase1.
 - Publication: existing draft PR #2 only; unmerged.
+
+## Repeated-directive verification — 2026-11-29T09:39:02Z
+
+- Re-uploaded architecture directive SHA256 `6f7863c756083d5cd496da13e4f896ee8f4e44b3d8f5a051c5e1e9c3f97bccd8` exactly matches the previously implemented directive; no new requirement or execution authority.
+- Assessed draft head: `883a2db5d41e556186d290f3430de75e0e86fe56`. Five locally tested controller/operator/event source files match the published Git blobs.
+- Reran the combined suite: **177 tests passed** (12 event-contract + 38 operator-strategy + 127 retained regressions). No prior certificate regenerated or changed.
+- Architecture, dependency audit, MODE B default design and conditional roadmap remain applicable. No redundant rebuild or new code change.
+- This verification cycle changes STATUS.md only. VPS/session facts below are retained from the earlier 2026-11-29 diagnostics, not rechecked during this cycle. Historical audit still requires the same single standard-user foreground handoff.
+- Operational NO-GO and separate Gate A/B approvals remain unchanged; no broker, terminal, credential, production, privilege, service, sealed-holdout or SHADOW activity.
 
 ## Fresh VPS / restricted-worker findings
 
