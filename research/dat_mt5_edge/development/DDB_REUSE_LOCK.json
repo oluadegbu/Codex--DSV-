@@ -1,0 +1,48 @@
+{
+  "upstream_repository": "oluadegbu/Codex--DSV-",
+  "upstream_pr": 1,
+  "upstream_commit": "67ae2dabda0797718b6c602cc3c3136ca876aa22",
+  "purpose": "Pinned unchanged reuse in isolated offline research package; not deployment or a new DDB protocol",
+  "files": [
+    {
+      "path": "dci/__init__.py",
+      "upstream_path": "src/dci/__init__.py",
+      "git_sha": "c5b7211c8214d608b1a937430fc9af33d2e293cf"
+    },
+    {
+      "path": "dci/bridge/__init__.py",
+      "upstream_path": "src/dci/bridge/__init__.py",
+      "git_sha": "866ae02ac66b4c720713fea61a30da83cbc8ed48"
+    },
+    {
+      "path": "dci/master/__init__.py",
+      "upstream_path": "src/dci/master/__init__.py",
+      "git_sha": "b02ab6b1480bed123c1ee445e39cca3a1e1ff288"
+    },
+    {
+      "path": "dci/bridge/protocol.py",
+      "upstream_path": "src/dci/bridge/protocol.py",
+      "git_sha": "f9b49bca9c55094179fd7cab6143b57e4f84ae9c"
+    },
+    {
+      "path": "dci/bridge/store.py",
+      "upstream_path": "src/dci/bridge/store.py",
+      "git_sha": "735d783a9bd5f082f77d718942ede743d5270788"
+    },
+    {
+      "path": "dci/bridge/runner.py",
+      "upstream_path": "src/dci/bridge/runner.py",
+      "git_sha": "a8942722368d63d73649b61e30fafab5d7be95d4"
+    },
+    {
+      "path": "dci/bridge/identity.py",
+      "upstream_path": "src/dci/bridge/identity.py",
+      "git_sha": "186801423a91716364bb43ae372f4b4d4c11295f"
+    },
+    {
+      "path": "dci/master/windows_protocol.py",
+      "upstream_path": "src/dci/master/windows_protocol.py",
+      "git_sha": "5e48eb897585a6c94ef8049c7419060476113c49"
+    }
+  ]
+}
