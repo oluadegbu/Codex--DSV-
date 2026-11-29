@@ -86,3 +86,6 @@ WITHHELD. Native Codex research and unattended operation are PROHIBITED here.
 Windows signer fingerprints, signed policy hash, clean clone pins and actual Codex
 service endpoints are missing; responsible owners are named in the report.
 No operational key/token was generated, enrolled, read or rotated; no VPS or production action. Existing tests use only ephemeral synthetic fixture keys.
+
+## Standing autonomy reconciliation — 2026-11-29
+See docs/master-program/BLOCKERS_AND_APPROVALS.md for one consolidated staged review. Management connectivity is Online but observed Administrator/High via OpenClaw-owned Node; it is not an authorized restricted worker. Existing pinned worker/addon are unchanged. Offline review and nine planning safety tests passed; no native test, enrollment, branch trust or persistent activation occurred. Existing DirectiveCodex is enabled, but its current effective worker token and native OS denial remain unobserved. Staging and named credential-free component cases are the next approval boundary; signer/native-turn/persistent grants remain separate and WITHHELD. Existing REQUEST-0009 and all quarantine/audit bytes remain intact. Routine safe development does not require new approval.

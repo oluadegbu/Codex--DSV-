@@ -1,0 +1,1440 @@
+{
+  "schema_version": 1,
+  "mode": "PROPOSED_PLANNING_ONLY",
+  "dispatch_enabled": false,
+  "source_baseline": "baa398bcce82d3c00dace61b6b647153308503de",
+  "updated_utc": "2026-11-29T08:33:22Z",
+  "authority": "Standing safe offline development only; no new runtime activation",
+  "count_scope": "66 enumerated remaining acceptance actions; not complete unknown external backlogs",
+  "actions": [
+    {
+      "id": "DMB-01",
+      "project": "DMB",
+      "title": "Ratify owner charters and ordered queue",
+      "owner": "DMB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [],
+      "state": "READY_OFFLINE",
+      "acceptance": "Owner review records every project, unknown backlog and priority",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Ratify owner charters and ordered queue",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DMB-02",
+      "project": "DMB",
+      "title": "Accept integrated genuine DDB result",
+      "owner": "DMB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [
+        "DDB-04"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Signed admission, native artifact, readback and reviewed receipt",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before accept integrated genuine ddb result",
+      "approval_category": "NATIVE_EXECUTION",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DMB-03",
+      "project": "DMB",
+      "title": "Certify three real isolated workstreams",
+      "owner": "DMB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [
+        "DMB-02",
+        "DAT_FUTURES-01",
+        "DPM-01"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Three actual project workers; OS negative access tests",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before certify three real isolated workstreams",
+      "approval_category": "NATIVE_EXECUTION",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DMB-04",
+      "project": "DMB",
+      "title": "Certify supported persistent Brain delivery",
+      "owner": "DMB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [
+        "DDB-06",
+        "HEG-01"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Authenticated trigger and durable return independent of browser",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before certify supported persistent brain delivery",
+      "approval_category": "PERSISTENT_DEPLOYMENT",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DMB-05",
+      "project": "DMB",
+      "title": "Certify actual outage and resource controls",
+      "owner": "DMB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [
+        "DMB-03",
+        "DMB-04",
+        "DDB-05",
+        "HEG-03"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Bounded real outages recover without duplicate effects",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before certify actual outage and resource controls",
+      "approval_category": "NATIVE_EXECUTION",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DMB-06",
+      "project": "DMB",
+      "title": "Scoped engineering and shadow signoff",
+      "owner": "DMB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [
+        "DMB-05",
+        "BHB-02"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Every declared scope has linked acceptance evidence",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Scoped engineering and shadow signoff",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DDB-01",
+      "project": "DDB",
+      "title": "Observe named credential-free preflight",
+      "owner": "DDB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Actual DirectiveCodex Medium token, native canaries and Job evidence",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/docs/DDB_PHASE10_5A_PREFLIGHT.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before observe named credential-free preflight",
+      "approval_category": "NATIVE_FIXTURE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DDB-02",
+      "project": "DDB",
+      "title": "Prepare fresh documents-only trust branch",
+      "owner": "DDB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Exact branch path ownership and initial commit reviewed; no Linux stream reset",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/docs/DDB_PHASE10_5A_PREFLIGHT.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before prepare fresh documents-only trust branch",
+      "approval_category": "TRUST_BRANCH",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DDB-03",
+      "project": "DDB",
+      "title": "Bind dedicated signers credential and policy",
+      "owner": "DDB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [
+        "DDB-01"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Reviewed public fingerprints, scope, expiry and dedicated credential owner",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/docs/DDB_PHASE10_5A_PREFLIGHT.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before bind dedicated signers credential and policy",
+      "approval_category": "CREDENTIAL_ENROLLMENT",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DDB-04",
+      "project": "DDB",
+      "title": "Run one signed native foreground cycle",
+      "owner": "DDB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [
+        "DDB-01",
+        "DDB-02",
+        "DDB-03"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "One authorized native artifact, signed receipt and GitHub readback",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/docs/DDB_PHASE10_5A_PREFLIGHT.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before run one signed native foreground cycle",
+      "approval_category": "NATIVE_EXECUTION",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DDB-05",
+      "project": "DDB",
+      "title": "Certify native cancellation and crash recovery",
+      "owner": "DDB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [
+        "DDB-04"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Separately bounded real cancellation and crash evidence; no uncertain rerun",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/docs/DDB_PHASE10_5A_PREFLIGHT.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before certify native cancellation and crash recovery",
+      "approval_category": "NATIVE_EXECUTION",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DDB-06",
+      "project": "DDB",
+      "title": "Approve existing durable carrier and host lifecycle",
+      "owner": "DDB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [
+        "DDB-04"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Exact authenticated endpoint, restricted host, singleton restart and STOP verified",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/docs/DDB_PHASE10_5A_PREFLIGHT.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before approve existing durable carrier and host lifecycle",
+      "approval_category": "PERSISTENT_DEPLOYMENT",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DDB-07",
+      "project": "DDB",
+      "title": "Certify carrier outage expiry and revocation",
+      "owner": "DDB engineering (role; no active worker assigned)",
+      "priority": "P0",
+      "dependencies": [
+        "DDB-05",
+        "DDB-06"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Real reconnect, stale/replay rejection and durable audit",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/docs/DDB_PHASE10_5A_PREFLIGHT.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before certify carrier outage expiry and revocation",
+      "approval_category": "NATIVE_EXECUTION",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DCI-01",
+      "project": "DCI",
+      "title": "Implement real finalized RPC DEX-aware decoding",
+      "owner": "DCI engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "READY_OFFLINE",
+      "acceptance": "Reviewed public fixtures distinguish swap, transfer, liquidity and failed transactions",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/docs/DCI_ARCHITECTURE.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Implement real finalized RPC DEX-aware decoding",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DCI-02",
+      "project": "DCI",
+      "title": "Validate causal wallet independence registry",
+      "owner": "DCI engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DCI-01"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Point-in-time provenance and linked-wallet deduplication validated",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/docs/DCI_ARCHITECTURE.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Validate causal wallet independence registry",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DCI-03",
+      "project": "DCI",
+      "title": "Implement real token and executable-liquidity risk",
+      "owner": "DCI engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DCI-01"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Unknown authority, extensions and stale data fail closed",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/docs/DCI_ARCHITECTURE.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Implement real token and executable-liquidity risk",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DCI-04",
+      "project": "DCI",
+      "title": "Validate scoring hypotheses out of sample",
+      "owner": "DCI engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DCI-02",
+        "DCI-03",
+        "TRADING_EDGE_RESEARCH-03"
+      ],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Registered weights, controls, costs and independent partitions",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/docs/DCI_ARCHITECTURE.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before validate scoring hypotheses out of sample",
+      "approval_category": "AUTHORIZED_DATA",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DCI-05",
+      "project": "DCI",
+      "title": "Measure durable paper feedback loop",
+      "owner": "DCI engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DCI-04"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "No real funds; paper outcomes and wallet recalibration audited",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/docs/DCI_ARCHITECTURE.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before measure durable paper feedback loop",
+      "approval_category": "SHADOW_ACTIVATION",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DAT_FUTURES-01",
+      "project": "DAT_FUTURES",
+      "title": "Reconcile actual repository and baseline",
+      "owner": "DAT_FUTURES engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Actual source evidence separated from synthetic lab",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before reconcile actual repository and baseline",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DAT_FUTURES-02",
+      "project": "DAT_FUTURES",
+      "title": "Validate non-trading contracts and mechanics",
+      "owner": "DAT_FUTURES engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DAT_FUTURES-01",
+        "TRADING_EDGE_RESEARCH-02"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Deterministic contract, cost and risk fixtures with provenance",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Validate non-trading contracts and mechanics",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DAT_FUTURES-03",
+      "project": "DAT_FUTURES",
+      "title": "Accept scoped recovery and engineering",
+      "owner": "DAT_FUTURES engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DAT_FUTURES-02"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Real baseline acceptance; DAT Temporal applicability explicitly mapped",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Accept scoped recovery and engineering",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DAT_MT5-01",
+      "project": "DAT_MT5",
+      "title": "Complete existing restricted source-data census",
+      "owner": "DAT_MT5 engineering (role; no active worker assigned)",
+      "priority": "P1",
+      "dependencies": [],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Approved non-admin audit returns census and identity evidence",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/5418c8322bdf3cd39ecbd0ed757977ae76b970a8/research/dat_mt5_edge/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before complete existing restricted source-data census",
+      "approval_category": "EXISTING_FOREGROUND_DATA_AUDIT",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "historical_data"
+    },
+    {
+      "id": "DAT_MT5-02",
+      "project": "DAT_MT5",
+      "title": "Verify data provider intended-use rights",
+      "owner": "DAT_MT5 engineering (role; no active worker assigned)",
+      "priority": "P1",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Provider provenance and permitted research uses recorded",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/5418c8322bdf3cd39ecbd0ed757977ae76b970a8/research/dat_mt5_edge/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before verify data provider intended-use rights",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "historical_data"
+    },
+    {
+      "id": "DAT_MT5-03",
+      "project": "DAT_MT5",
+      "title": "Qualify first EURUSD dataset",
+      "owner": "DAT_MT5 engineering (role; no active worker assigned)",
+      "priority": "P1",
+      "dependencies": [
+        "DAT_MT5-01",
+        "DAT_MT5-02"
+      ],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Timezones, dates, OHLC, gaps, costs and splits reviewed; holdout preserved",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/5418c8322bdf3cd39ecbd0ed757977ae76b970a8/research/dat_mt5_edge/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before qualify first eurusd dataset",
+      "approval_category": "AUTHORIZED_DATA",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "historical_data"
+    },
+    {
+      "id": "DAT_MT5-04",
+      "project": "DAT_MT5",
+      "title": "Prepare native compile and private Gate A manifest",
+      "owner": "DAT_MT5 engineering (role; no active worker assigned)",
+      "priority": "P1",
+      "dependencies": [],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Reviewed source and EX5; account-role, terminal and symbol allowlists",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/5418c8322bdf3cd39ecbd0ed757977ae76b970a8/research/dat_mt5_edge/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before prepare native compile and private gate a manifest",
+      "approval_category": "NATIVE_BUILD",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "execution_engineering"
+    },
+    {
+      "id": "DAT_MT5-05",
+      "project": "DAT_MT5",
+      "title": "Run separately approved read-only Gate A session",
+      "owner": "DAT_MT5 engineering (role; no active worker assigned)",
+      "priority": "P1",
+      "dependencies": [
+        "DAT_MT5-04"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Bounded demo read-only connection; independent account isolation",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/5418c8322bdf3cd39ecbd0ed757977ae76b970a8/research/dat_mt5_edge/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before run separately approved read-only gate a session",
+      "approval_category": "BROKER_READ_ONLY",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "historical_data"
+    },
+    {
+      "id": "DAT_MT5-06",
+      "project": "DAT_MT5",
+      "title": "Research operator-advisory historical evidence",
+      "owner": "DAT_MT5 engineering (role; no active worker assigned)",
+      "priority": "P1",
+      "dependencies": [
+        "DAT_MT5-03",
+        "TRADING_EDGE_RESEARCH-03"
+      ],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Chronological evaluation, costs and uncertainty; no universal profitability gate",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/5418c8322bdf3cd39ecbd0ed757977ae76b970a8/research/dat_mt5_edge/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before research operator-advisory historical evidence",
+      "approval_category": "AUTHORIZED_DATA",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "historical_profitability"
+    },
+    {
+      "id": "DAT_MT5-07",
+      "project": "DAT_MT5",
+      "title": "Review actual order-adapter semantics and Gate B packet",
+      "owner": "DAT_MT5 engineering (role; no active worker assigned)",
+      "priority": "P1",
+      "dependencies": [
+        "DAT_MT5-05",
+        "DAT_MT5-08",
+        "DAT_MT5-09",
+        "DAT_MT5-10"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Deterministic controls and independent review; no order submission in engineering",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/5418c8322bdf3cd39ecbd0ed757977ae76b970a8/research/dat_mt5_edge/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Review actual order-adapter semantics and Gate B packet",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "execution_engineering"
+    },
+    {
+      "id": "DAT_MT5-08",
+      "project": "DAT_MT5",
+      "title": "Verify original control source and recovery baseline",
+      "owner": "DAT_MT5 engineering (role; no active worker assigned)",
+      "priority": "P1",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Source, backup, kill-switch and account boundaries independently evidenced",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/5418c8322bdf3cd39ecbd0ed757977ae76b970a8/research/dat_mt5_edge/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before verify original control source and recovery baseline",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "historical_data"
+    },
+    {
+      "id": "DAT_MT5-09",
+      "project": "DAT_MT5",
+      "title": "Specify operator-selected strategy contract",
+      "owner": "DAT_MT5 engineering (role; no active worker assigned)",
+      "priority": "P1",
+      "dependencies": [],
+      "state": "READY_OFFLINE",
+      "acceptance": "Versioned strategy parameters, explicit operator intent and account binding",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/5418c8322bdf3cd39ecbd0ed757977ae76b970a8/research/dat_mt5_edge/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Specify operator-selected strategy contract",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "execution_engineering"
+    },
+    {
+      "id": "DAT_MT5-10",
+      "project": "DAT_MT5",
+      "title": "Specify intelligent assessment and mandatory risk boundary",
+      "owner": "DAT_MT5 engineering (role; no active worker assigned)",
+      "priority": "P1",
+      "dependencies": [],
+      "state": "READY_OFFLINE",
+      "acceptance": "Advisory research separated from mandatory authorization, hard limits and account isolation",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/5418c8322bdf3cd39ecbd0ed757977ae76b970a8/research/dat_mt5_edge/STATUS.md",
+          "scope": "Published scoped baseline; not completion evidence"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Specify intelligent assessment and mandatory risk boundary",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "execution_engineering"
+    },
+    {
+      "id": "DPM-01",
+      "project": "DPM",
+      "title": "Reconcile actual DPM baseline",
+      "owner": "DPM engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Actual repo and scope evidenced, not synthetic scenario lab",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before reconcile actual dpm baseline",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DPM-02",
+      "project": "DPM",
+      "title": "Validate portfolio simulations and independent evaluation",
+      "owner": "DPM engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DPM-01",
+        "TRADING_EDGE_RESEARCH-02"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Costs, adverse scenarios, OOS and reproducible results",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Validate portfolio simulations and independent evaluation",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DPM-03",
+      "project": "DPM",
+      "title": "Accept scoped research engineering",
+      "owner": "DPM engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DPM-02"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Reviewed evidence supports only declared non-trading scope",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Accept scoped research engineering",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DSV-01",
+      "project": "DSV",
+      "title": "Refresh scoped deployment metadata",
+      "owner": "DSV engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Actual host, identity, dependencies and connectivity recorded without secrets",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before refresh scoped deployment metadata",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DSV-02",
+      "project": "DSV",
+      "title": "Select reuse of approved hosting",
+      "owner": "DSV engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DSV-01",
+        "OPENCLAW-01"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Verified ownership, auth and durability; no assumed browser-independent service",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Select reuse of approved hosting",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DSV-03",
+      "project": "DSV",
+      "title": "Certify supervisory gateway on approved carrier",
+      "owner": "DSV engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DSV-02",
+        "DDB-07"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Authenticated bounded control and results; no execution authority inheritance",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before certify supervisory gateway on approved carrier",
+      "approval_category": "PERSISTENT_DEPLOYMENT",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "OPENCLAW-01",
+      "project": "OPENCLAW",
+      "title": "Reconcile local boundary and ownership",
+      "owner": "OPENCLAW engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Read-only evidence distinguishes Admin runtime from restricted worker",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before reconcile local boundary and ownership",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "OPENCLAW-02",
+      "project": "OPENCLAW",
+      "title": "Specify non-trading operator contract",
+      "owner": "OPENCLAW engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "OPENCLAW-01",
+        "BHB-01"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Supervisory interface and permissions documented; no production changes",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Specify non-trading operator contract",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "TEMPORAL-01",
+      "project": "TEMPORAL",
+      "title": "Verify existing endpoint namespace and ownership",
+      "owner": "TEMPORAL engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Actual approved cluster, queue and authorization evidence",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before verify existing endpoint namespace and ownership",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "TEMPORAL-02",
+      "project": "TEMPORAL",
+      "title": "Certify DMB staging workflow",
+      "owner": "TEMPORAL engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "TEMPORAL-01",
+        "BHB-01"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Durable activity fencing and replay on approved staging host",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before certify dmb staging workflow",
+      "approval_category": "PERSISTENT_DEPLOYMENT",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "TEMPORAL-03",
+      "project": "TEMPORAL",
+      "title": "Reconcile protected DAT integration milestone",
+      "owner": "TEMPORAL engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "TEMPORAL-01"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Preserve already approved architecture; actual DAT variant and implementation evidenced",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Reconcile protected DAT integration milestone",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "PULSE-01",
+      "project": "PULSE",
+      "title": "Verify provider interface and ownership",
+      "owner": "PULSE engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Actual approved route and credential owner identified without credential access",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before verify provider interface and ownership",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "PULSE-02",
+      "project": "PULSE",
+      "title": "Certify approved notification delivery",
+      "owner": "PULSE engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "PULSE-01",
+        "HEG-01"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Approved real delivery distinct from authorization",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before certify approved notification delivery",
+      "approval_category": "EXTERNAL_PROVIDER",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "BHB-01",
+      "project": "BHB",
+      "title": "Map canonical signed protocol contracts",
+      "owner": "BHB engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "READY_OFFLINE",
+      "acceptance": "Portable schemas, fences, identity and current DDB mapping reviewed",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Map canonical signed protocol contracts",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "BHB-02",
+      "project": "BHB",
+      "title": "Accept real transport conformance",
+      "owner": "BHB engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "BHB-01",
+        "DDB-04"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Actual authenticated handoff conforms; simulation labeled",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before accept real transport conformance",
+      "approval_category": "NATIVE_EXECUTION",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "HEG-01",
+      "project": "HEG",
+      "title": "Verify authenticated approval and revocation contract",
+      "owner": "HEG engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "READY_OFFLINE",
+      "acceptance": "Exact identity/request/scope/expiry binding and revocation evidence",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Verify authenticated approval and revocation contract",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "HEG-02",
+      "project": "HEG",
+      "title": "Certify approved WhatsApp and independent email",
+      "owner": "HEG engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "HEG-01",
+        "PULSE-01"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Real approved channels, bounded retry, dedupe; delivery never approval",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before certify approved whatsapp and independent email",
+      "approval_category": "EXTERNAL_PROVIDER",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "HEG-03",
+      "project": "HEG",
+      "title": "Certify control-plane degradation response",
+      "owner": "HEG engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "HEG-02",
+        "DDB-07"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Actual outage preserves blocked work and emits prescribed degraded state",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before certify control-plane degradation response",
+      "approval_category": "NATIVE_EXECUTION",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "TRADING_EDGE_RESEARCH-01",
+      "project": "TRADING_EDGE_RESEARCH",
+      "title": "Reconcile umbrella scope and actual baseline",
+      "owner": "TRADING_EDGE_RESEARCH engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Named research projects and evidence boundaries independently identified",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before reconcile umbrella scope and actual baseline",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "TRADING_EDGE_RESEARCH-02",
+      "project": "TRADING_EDGE_RESEARCH",
+      "title": "Define shared data cost and lineage contracts",
+      "owner": "TRADING_EDGE_RESEARCH engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "TRADING_EDGE_RESEARCH-01"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Rights, provenance and reproducibility without credential sharing",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Define shared data cost and lineage contracts",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "TRADING_EDGE_RESEARCH-03",
+      "project": "TRADING_EDGE_RESEARCH",
+      "title": "Review out-of-sample and sealed-holdout policy",
+      "owner": "TRADING_EDGE_RESEARCH engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "TRADING_EDGE_RESEARCH-01"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Chronological independent evaluation, no unapproved sealed holdout access",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Review out-of-sample and sealed-holdout policy",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DIRECTIVE_SMC-01",
+      "project": "DIRECTIVE_SMC",
+      "title": "Locate actual repo and baseline",
+      "owner": "DIRECTIVE_SMC engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Accessible evidence or explicit UNVERIFIED",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before locate actual repo and baseline",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DIRECTIVE_SMC-02",
+      "project": "DIRECTIVE_SMC",
+      "title": "Define owner charter and remaining backlog",
+      "owner": "DIRECTIVE_SMC engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DIRECTIVE_SMC-01"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Owner-reviewed acceptance scope and measurable actions",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Define owner charter and remaining backlog",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DIRECTIVE_ENGINE_PRO-01",
+      "project": "DIRECTIVE_ENGINE_PRO",
+      "title": "Locate actual repo and baseline",
+      "owner": "DIRECTIVE_ENGINE_PRO engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Accessible evidence or explicit UNVERIFIED",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before locate actual repo and baseline",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DIRECTIVE_ENGINE_PRO-02",
+      "project": "DIRECTIVE_ENGINE_PRO",
+      "title": "Define owner charter and remaining backlog",
+      "owner": "DIRECTIVE_ENGINE_PRO engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DIRECTIVE_ENGINE_PRO-01"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Owner-reviewed acceptance scope and measurable actions",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Define owner charter and remaining backlog",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DIRECTIVE_ORB-01",
+      "project": "DIRECTIVE_ORB",
+      "title": "Locate actual repo and baseline",
+      "owner": "DIRECTIVE_ORB engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Accessible evidence or explicit UNVERIFIED",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before locate actual repo and baseline",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DIRECTIVE_ORB-02",
+      "project": "DIRECTIVE_ORB",
+      "title": "Define owner charter and remaining backlog",
+      "owner": "DIRECTIVE_ORB engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DIRECTIVE_ORB-01"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Owner-reviewed acceptance scope and measurable actions",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Define owner charter and remaining backlog",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DATI-01",
+      "project": "DATI",
+      "title": "Preserve queued charter only",
+      "owner": "DATI engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "QUEUED",
+      "acceptance": "No development activation until reprioritized explicitly",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Retain queued status",
+      "approval_category": "QUEUED",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DAR-01",
+      "project": "DAR",
+      "title": "Resolve DAR and VMA identity and baseline",
+      "owner": "DAR engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Actual scope and relationship evidenced; legacy combined label not assumed",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before resolve dar and vma identity and baseline",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "DAR-02",
+      "project": "DAR",
+      "title": "Certify isolated recovery acceptance",
+      "owner": "DAR engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DAR-01"
+      ],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "Approved restore drill proves independent recovery without production change",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before certify isolated recovery acceptance",
+      "approval_category": "NATIVE_EXECUTION",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "VMA-01",
+      "project": "VMA",
+      "title": "Verify actual baseline and authority",
+      "owner": "VMA engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "DAR-01"
+      ],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Owner, repo, routing authority and separation evidenced",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before verify actual baseline and authority",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "VMA-02",
+      "project": "VMA",
+      "title": "Validate routing and validation contracts",
+      "owner": "VMA engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "VMA-01"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Scope-specific evidence and deterministic fixtures",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Validate routing and validation contracts",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "CRYPTO_RESEARCH-01",
+      "project": "CRYPTO_RESEARCH",
+      "title": "Identify active crypto initiatives",
+      "owner": "CRYPTO_RESEARCH engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_EVIDENCE",
+      "acceptance": "Named baseline records; no inferred projects omitted",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before identify active crypto initiatives",
+      "approval_category": "READ_ONLY_ACCESS",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "CRYPTO_RESEARCH-02",
+      "project": "CRYPTO_RESEARCH",
+      "title": "Reuse DCI hypotheses without duplicate platform",
+      "owner": "CRYPTO_RESEARCH engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [
+        "CRYPTO_RESEARCH-01",
+        "DCI-02",
+        "TRADING_EDGE_RESEARCH-03"
+      ],
+      "state": "READY_OFFLINE",
+      "acceptance": "Explicit research boundaries and shared public evidence",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Perform bounded offline review: Reuse DCI hypotheses without duplicate platform",
+      "approval_category": "EXISTING_OFFLINE",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    },
+    {
+      "id": "CRYPTO_EXECUTION_PLANNED-01",
+      "project": "CRYPTO_EXECUTION_PLANNED",
+      "title": "Retain unauthorized execution boundary",
+      "owner": "CRYPTO_EXECUTION_PLANNED engineering (role; no active worker assigned)",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "BLOCKED_APPROVAL",
+      "acceptance": "No signing, wallet, broker or financial execution pathway activated",
+      "evidence": [
+        {
+          "url": "https://github.com/oluadegbu/Codex--DSV-/blob/baa398bcce82d3c00dace61b6b647153308503de/portfolio/REGISTRY.v1.json",
+          "scope": "Legacy registry only; actual project UNVERIFIED"
+        }
+      ],
+      "next_action": "Resolve named evidence/approval gate before retain unauthorized execution boundary",
+      "approval_category": "FINANCIAL_AUTHORITY",
+      "last_verified_utc": "2026-11-29T08:33:22Z",
+      "lane": "development"
+    }
+  ]
+}
