@@ -51,6 +51,7 @@ class Policy:
     max_lot: str = '0.10'
     risk_per_trade: str = '1.00'
     max_open_risk: str = '2.00'
+    max_drawdown: str = '2.00'  # synthetic peak-equity drawdown ceiling; never a production setting
     daily_loss: str = '1.00'
     max_positions: int = 1  # pending reservations count too
     max_spread: str = '0.05'
@@ -64,7 +65,7 @@ class Policy:
                 not i.account.startswith('FIXTURE-') or not i.server.startswith('OFFLINE-') or i.currency != 'USD'):
             raise Blocked('fixture demo-only account required')
         for x in (self.min_lot, self.lot_step, self.max_lot, self.risk_per_trade,
-                  self.max_open_risk, self.daily_loss, self.max_spread):
+                  self.max_open_risk, self.daily_loss, self.max_drawdown, self.max_spread):
             positive(x)
         if decimal(self.min_lot) > decimal(self.max_lot) or decimal(self.min_lot) % decimal(self.lot_step):
             raise Blocked('invalid quantity rules')
@@ -348,10 +349,11 @@ class Controller:
         if self.store.was_new:
             with self.store.db:
                 for k, v in {'orders': {}, 'halted': True, 'stopped': False, 'reason': 'STARTUP_UNRECONCILED',
-                             'quote': None, 'clock': -1, 'day': None, 'day_start': None, 'last_equity': None}.items():
+                             'quote': None, 'clock': -1, 'day': None, 'day_start': None, 'last_equity': None,
+                             'peak_equity': str(self.broker.equity())}.items():
                     self.store.put(k, v)
         try:
-            self.store.require(('orders','halted','stopped','reason','quote','clock','day','day_start','last_equity'))
+            self.store.require(('orders','halted','stopped','reason','quote','clock','day','day_start','last_equity','peak_equity'))
             if type(self.store.get('orders')) is not dict or any(type(self.store.get(k)) is not bool for k in ('halted','stopped')):
                 raise Blocked('corrupt controller state')
         except Exception:
@@ -402,12 +404,18 @@ class Controller:
 
     def _daily(self, now):
         equity = self.broker.equity(); day = now//86400000
+        peak = max(equity, decimal(self.store.get('peak_equity')))
+        self.store.put('peak_equity', str(peak))
         if self.store.get('day') != day:
             previous = self.store.get('last_equity')
             self.store.put('day', day)
             self.store.put('day_start', str(equity) if previous is None else previous)
         self.store.put('last_equity', str(equity))
         return decimal(self.store.get('day_start'))-equity >= decimal(self.policy.daily_loss)
+
+    def _drawdown_breach(self):
+        peak = decimal(self.store.get('peak_equity'))
+        return peak-self.broker.equity() >= decimal(self.policy.max_drawdown)
 
     def on_quote(self, raw: bytes, now: int):
         try:
@@ -435,6 +443,8 @@ class Controller:
                 self._sync(); breach = self._daily(now)
             if breach:
                 self.emergency_stop('DAILY_LOSS', now)
+            elif self._drawdown_breach():
+                self.emergency_stop('DRAWDOWN', now)
             elif self._post_fill_risk_breach():
                 self.emergency_stop('POST_FILL_RISK_BREACH', now)
             elif self.store.get('stopped'):
@@ -467,6 +477,8 @@ class Controller:
                 self.store.event('RECONCILED', {'stopped': self.store.get('stopped')})
             if breach:
                 self.emergency_stop('DAILY_LOSS', now)
+            elif self._drawdown_breach():
+                self.emergency_stop('DRAWDOWN', now)
             elif self._post_fill_risk_breach():
                 self.emergency_stop('POST_FILL_RISK_BREACH', now)
             elif self.store.get('stopped'):
@@ -489,9 +501,9 @@ class Controller:
             risks.append(self._risk_per_lot(basis, r['stop'], r['side'])*decimal(r['quantity']))
         return any(r > decimal(self.policy.risk_per_trade) for r in risks) or sum(risks, ZERO) > decimal(self.policy.max_open_risk)
 
-    def submit(self, signal: Signal, now: int):
+    def submit(self, signal: Signal, now: int, *, risk_cap=None):
         try:
-            return self._submit(signal, now)
+            return self._submit(signal, now, risk_cap=risk_cap)
         except (ValueError, ArithmeticError) as exc:
             with self.store.db:
                 self.store.event('LOCAL_ENTRY_BLOCKED', {'signal_id': str(getattr(signal,'signal_id','INVALID'))[:64], 'reason': str(exc)})
@@ -499,14 +511,15 @@ class Controller:
                 self._halt(str(exc))
             raise
 
-    def _submit(self, signal: Signal, now: int):
+    def _submit(self, signal: Signal, now: int, *, risk_cap=None):
         self._account()
         if type(signal) is not Signal or signal.label != LABEL:
             raise Blocked('execution-test signal required')
         if type(signal.signal_id) is not str or not signal.signal_id or len(signal.signal_id) > 64 or not signal.signal_id.isascii():
             raise Blocked('bounded signal identity')
         client_id = 'SIM-'+hashlib.sha256(signal.signal_id.encode()).hexdigest()[:24]
-        fingerprint = canonical(asdict(signal))
+        cap = positive(risk_cap) if risk_cap is not None else None
+        fingerprint = canonical(asdict(signal)) if cap is None else canonical({'signal': asdict(signal), 'risk_cap': str(cap)})
         orders = self.store.get('orders')
         if client_id in orders:
             if orders[client_id]['fingerprint'] != fingerprint:
@@ -520,6 +533,8 @@ class Controller:
             breach = self._daily(now)
         if breach:
             self.emergency_stop('DAILY_LOSS', now); raise Blocked('daily loss')
+        if self._drawdown_breach():
+            self.emergency_stop('DRAWDOWN', now); raise Blocked('drawdown')
         p = self.policy; c = self.broker.contract
         if type(signal.side) is not int or signal.side not in (-1, 1) or signal.kind not in ('MARKET', 'LIMIT', 'STOP'):
             raise Blocked('invalid side/order kind')
@@ -547,6 +562,8 @@ class Controller:
         risk = self._risk_per_lot(entry, signal.stop, signal.side)
         remaining_daily = decimal(p.daily_loss)-max(ZERO, decimal(self.store.get('day_start'))-self.broker.equity())
         budget = min(decimal(p.risk_per_trade), self.broker.equity(), remaining_daily)
+        if cap is not None:
+            budget = min(budget, cap)  # optional reduction only; never changes persisted policy
         qty = (min(decimal(p.max_lot), budget/risk)/decimal(p.lot_step)).to_integral_value(rounding=ROUND_FLOOR)*decimal(p.lot_step)
         if p.minimal_size_only:
             qty = min(qty, decimal(p.min_lot))
@@ -571,6 +588,28 @@ class Controller:
             row['status'] = result['status']; orders[client_id] = row
             self.store.put('orders', orders); self.store.event('ACKNOWLEDGED', {'client_id': client_id, 'status': result['status']})
         return row
+
+    def close_owned(self, client_id, now):
+        """Offline rule exit; durable intent, owned reduction only, no entry authority."""
+        self._account()
+        with self.store.db:
+            self._clock(now); self._fresh(now); self._sync()
+            if self.store.get('halted') or self.store.get('stopped'):
+                raise Blocked('halted/stopped: use existing emergency/recovery path')
+            known = self.store.get('orders')
+            if client_id not in known:
+                raise Blocked('unowned close')
+            if known[client_id]['status'] in ('CLOSED', 'CANCELLED', 'REJECTED', 'LOCAL_REJECTED'):
+                return known[client_id]
+            self.store.event('RULE_EXIT_INTENT_DURABLE', {'client_id': client_id})
+        try:
+            self.broker.reduce(client_id, 'OPERATOR_RULE_EXIT')
+        except Blocked as exc:
+            self._halt('RULE_EXIT_UNRESOLVED:'+str(exc)); raise
+        with self.store.db:
+            self._sync()
+            self.store.event('RULE_EXIT_RECONCILED', {'client_id': client_id})
+        return self.store.get('orders')[client_id]
 
     def _flatten(self, now):
         self._account(); self._fresh(now)
@@ -639,3 +678,4 @@ def execution_test_signal(q: dict, run_id='ONE_SHOT'):
     return Signal('NON_EDGE_EXECUTION_TEST:'+run_id, 1, 'MARKET',
                   str(ask-Decimal('0.10')), str(ask+Decimal('0.10')),
                   q['timestamp_ms']+10000)
+

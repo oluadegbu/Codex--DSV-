@@ -1,0 +1,14 @@
+{
+  "schema":"DAT_OPERATOR_STRATEGY_V1",
+  "id":"operator_sma_fixture",
+  "version":1,
+  "enabled":false,
+  "research_status":"OPERATOR_DEFINED_UNVALIDATED",
+  "instruments":["TESTCFD"],
+  "session":{"timezone":"America/New_York","weekdays":[0,1,2,3,4],"start_minute":0,"end_minute":1440},
+  "entries":[{"side":1,"all":[{"left":{"timeframe":60,"field":"close","period":1},"op":"GT","right":{"timeframe":60,"field":"sma","period":3}}]}],
+  "exits":[{"left":{"timeframe":60,"field":"close","period":1},"op":"LT","right":{"timeframe":60,"field":"sma","period":3}}],
+  "risk":{"max_risk":"1.00","stop_ticks":10,"target_ticks":30,"signal_life_ms":10000},
+  "management":{"break_even_trigger_ticks":0,"trailing_trigger_ticks":0,"trailing_distance_ticks":0},
+  "intelligence":{"mode":"B","approved_min_multiplier":"0.25","required_metrics":[],"filters":[]}
+}
