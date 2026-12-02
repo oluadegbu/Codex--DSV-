@@ -18,11 +18,11 @@ Raw position snapshots must correlate scope/sequence/time/quote, order/deal/posi
 
 Exact frame replay never creates a new flat sample or renews data freshness. Durable intent before watchdog observation, uncertain-cycle latch and restart handling prevent blind retries. Fault injection covers cross-ledger changes, crashes after watchdog effects, stale/scope/owner/sequence/quote/linkage conflicts, budget/protection problems, and conservative FX rounding boundaries. Consistent fixtures can supply model-only flat evidence, never broker certification or entry authority.
 
-Tests exposed one replay-clock gap: a fresh exact replay did not advance the last evaluation clock, allowing a later call to regress behind it. Fixed both the new facade and existing offline watchdog to persist replay-observation time without treating replay as fresh data or clearing halts. Existing risk/authority policy remains unchanged.
+Tests exposed one replay-clock gap: a fresh exact replay did not advance the last evaluation clock, allowing a later call to regress behind it. Fixed both the new facade and existing offline watchdog to persist replay-observation time without treating replay as fresh data or clearing halts. The facade also explicitly applies the existing per-trade risk ceiling when reconciling positions; the larger aggregate open-risk ceiling cannot replace it. A boundary fixture verifies this distinction. Existing risk/authority policy remains unchanged.
 
 ## Verification
 
-**322 tests pass: 23 new plus all 299 retained cases.** Two complete final runs produced identical result JSON SHA256 `9be3eee8c0f0cec20f9e42f4fafb046f854af13975afa899ff4a5e865a926fc7`.
+**323 tests pass: 24 new plus all 299 retained cases.** Two complete final runs produced identical result JSON SHA256 `367f44d982e7e2de58bd41a2fc1b8ebe877d4465f91797a2fb06c27c6c2f0b49`.
 
     python -m development.certify_batch_0004
 

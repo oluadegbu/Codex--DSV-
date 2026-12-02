@@ -7,7 +7,7 @@
   ],
   "financial_authority": false,
   "native_worker_activated": false,
-  "new_tests": 23,
+  "new_tests": 24,
   "passed": true,
   "retained_tests": 299,
   "scope": "OFFLINE_UNIFIED_FACADE_FAULTS_AND_PUBLICATION_RECONCILIATION",
@@ -15,8 +15,8 @@
     "DEVELOPMENT_QUEUE.json": "f0c37a62ab461ef9e9bf730b60ca294ce535366e32d57a8d32ac8b09e1105daa",
     "development/certify_batch_0004.py": "a0be99b0a050fd8488b07abbee14ce60a64fe14d6c844efbcb09896ce7d938b4",
     "development/test_worker.py": "afb90ab67cb4511f07ac9ef6d7886986107e48aa3cf190b1c87562ab5ce3b30c",
-    "execution_lab/facade.py": "d098ffad072ee773c217ee1663a465e4b2d4420061b17d8b19e0b2b1137a101c",
-    "execution_lab/test_facade.py": "738266ffeb6b50ddb03819bd74d2fb0e689ee5f5ce8019cd74bcbc428e67583d",
+    "execution_lab/facade.py": "7ede82c653ba4eda0a4d8f92f559adaa221cd73de16073b2970a9f6418ccfb50",
+    "execution_lab/test_facade.py": "9408fd71d1c40764e2c9a1989c616f7614b7cdca40c90c57977e8b4d04c1853e",
     "execution_lab/watchdog.py": "90be1c0fb534868ffc20db23289abd87dc99fcf4fb0efc87ee48806aa83fb96c"
   },
   "test_ids": [
@@ -111,6 +111,7 @@
     "execution_lab.test_facade.FacadeTests.test_mixed_owner_scope_or_journal_heads_rejected",
     "execution_lab.test_facade.FacadeTests.test_open_fill_requires_fresh_position_linkage",
     "execution_lab.test_facade.FacadeTests.test_partial_fill_reservation_and_unknown_cancel_remain_blocked",
+    "execution_lab.test_facade.FacadeTests.test_per_trade_risk_cap_is_not_replaced_by_larger_open_risk_cap",
     "execution_lab.test_facade.FacadeTests.test_source_change_during_read_is_detected_by_second_fence",
     "execution_lab.test_facade.FacadeTests.test_two_correlated_empty_snapshots_prove_fixture_flat_only",
     "execution_lab.test_facade.FacadeTests.test_unknown_order_cannot_be_hidden_by_empty_inventory",
@@ -343,5 +344,5 @@
     "tests_phase6_2.test_readiness.ShadowTests.test_out_of_order_and_future_denied",
     "tests_phase6_2.test_readiness.ShadowTests.test_rejection_does_not_advance"
   ],
-  "tests_run": 322
+  "tests_run": 323
 }

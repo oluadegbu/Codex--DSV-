@@ -73,6 +73,9 @@ class FacadeTests(unittest.TestCase):
     def test_missing_protection_is_not_healthy_combined_evidence(self):
         self.open_position();r=self.g.evaluate(self.frame(position_snapshot=self.snapshot(stop=None)),T)
         self.assertIn('UNPROTECTED_FILLED_EXPOSURE',r['issues']);self.assertTrue(r['halted'])
+    def test_per_trade_risk_cap_is_not_replaced_by_larger_open_risk_cap(self):
+        self.open_position();r=self.g.evaluate(self.frame(position_snapshot=self.snapshot(stop='99.54')),T)
+        self.assertIn('MODELED_OPEN_RISK_BREACH',r['issues']);self.assertTrue(r['halted'])
     def test_mismatched_order_inventory_quantities_rejected(self):
         self.open_position();p=self.snapshot();p=replace(p,positions=(replace(p.positions[0],lots='.02'),))
         with self.assertRaises(Blocked):self.g.evaluate(self.frame(position_snapshot=p),T)

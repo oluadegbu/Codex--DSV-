@@ -106,7 +106,7 @@ class SafetyFacade:
         if f.position_snapshot is not None:
             ps=f.position_snapshot
             if type(ps) is not Snapshot or ps.sequence!=f.sequence or ps.timestamp_ms!=f.timestamp_ms or (decimal(ps.bid),decimal(ps.ask))!=(b,a):raise Blocked('position/frame correlation')
-            pr=reconcile_snapshot(self.replay.intent,events,ps,self.scope.owner,now)
+            pr=reconcile_snapshot(self.replay.intent,events,ps,self.scope.owner,now,max_risk=Policy().risk_per_trade)
             book={(p['position_id'],p['owner'],p['side'],decimal(p['lots']),decimal(p['entry'])) for p in positions}
             observed={(p.position_id,p.owner_digest,p.side,decimal(p.lots),decimal(p.entry)) for p in ps.positions}
             if book!=observed:raise Blocked('order/deal/position and inventory mismatch')
