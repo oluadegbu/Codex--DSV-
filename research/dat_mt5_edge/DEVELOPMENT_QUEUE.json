@@ -2,8 +2,8 @@
   "schema": "DAT_MT5_LOCAL_DEVELOPMENT_QUEUE_V1",
   "informational_local_planning_only": true,
   "authority_source": "Explicit user offline development directive; not this JSON or Markdown",
-  "as_of_utc": "2026-12-02T03:51:45Z",
-  "batch_limit_actions": 5,
+  "as_of_utc": "2026-12-02T04:49:00Z",
+  "batch_limit_actions": 2,
   "native_worker_activated": false,
   "actions": [
     {
@@ -445,7 +445,7 @@
         "DAT_MT5_DEV_0009",
         "DAT_MT5_DEV_0010"
       ],
-      "state": "READY",
+      "state": "COMPLETE",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",
@@ -460,8 +460,12 @@
       ],
       "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
       "estimated_effort": "1-2 focused offline cycles",
-      "next_executable_action": "Define unified evidence input/output and adversarial replay fixtures",
-      "evidence": []
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "execution_lab/facade.py",
+        "execution_lab/test_facade.py",
+        "development/results/batch_0004.json"
+      ]
     },
     {
       "action_id": "DAT_MT5_DEV_0019",
@@ -470,7 +474,7 @@
       "dependencies": [
         "DAT_MT5_DEV_0018"
       ],
-      "state": "QUEUED",
+      "state": "COMPLETE",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",
@@ -485,7 +489,38 @@
       ],
       "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
       "estimated_effort": "1-2 focused offline cycles",
-      "next_executable_action": "Inject bounded cancellation/FX/inventory/watchdog faults after facade integration",
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "execution_lab/facade.py",
+        "execution_lab/test_facade.py",
+        "development/results/batch_0004.json"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0020",
+      "objective": "Resolve partial-order reservation and reversal/deal-linkage semantics in the offline facade without weakening hard caps",
+      "priority": "P0",
+      "dependencies": [
+        "DAT_MT5_DEV_0018",
+        "DAT_MT5_DEV_0019"
+      ],
+      "state": "READY",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Explicit single-order partial-fill reservation accounting and complete reversal/close deal linkage",
+        "Cross-currency contract mismatch stays blocked until a reviewed conversion profile exists",
+        "No authorization or hard-cap relaxation"
+      ],
+      "evidence_requirements": [
+        "Deterministic boundary/fault fixtures and exact commit"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Define reservation/deal linkage cases and extend the mutation-free facade under existing risk gates",
       "evidence": []
     }
   ]

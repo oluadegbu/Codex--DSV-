@@ -52,9 +52,9 @@ class QueueTests(unittest.TestCase):
     def test_published_backlog_selects_independent_next_task(self):
         q=json.loads((Path(__file__).resolve().parents[1]/'DEVELOPMENT_QUEUE.json').read_text())
         rows=validate_queue(q['actions'])
-        self.assertEqual(next_action(q['actions'])['action_id'],'DAT_MT5_DEV_0018')
+        self.assertEqual(next_action(q['actions'])['action_id'],'DAT_MT5_DEV_0020')
         self.assertEqual(rows['DAT_MT5_DEV_0012']['state'],'NEEDS_HUMAN')
-        self.assertEqual(sum(a['state']=='COMPLETE' for a in q['actions']),11)
+        self.assertEqual(sum(a['state']=='COMPLETE' for a in q['actions']),13)
 
     def test_upstream_DDB_files_match_pinned_blobs(self):
         import hashlib

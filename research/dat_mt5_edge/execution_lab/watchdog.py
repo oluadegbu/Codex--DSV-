@@ -58,10 +58,10 @@ class Watchdog:
             if h.sequence<=s['sequence']:
                 if h.sequence!=s['sequence'] or digest!=s['digest']:raise Blocked('health replay conflict')
                 # Replays cannot renew freshness or bypass expiry/disconnect checks.
-                if issues:
-                    with self.store.db:
-                        s['halted']=True;s['reason']=issues;s['zero']=None;s['last_now']=now
-                        self.store.put('state',s);self.store.event('WATCHDOG_REPLAY_EXPIRED',s)
+                with self.store.db:
+                    s['last_now']=now
+                    if issues:s['halted']=True;s['reason']=issues;s['zero']=None
+                    self.store.put('state',s);self.store.event('WATCHDOG_REPLAY_OBSERVED',s)
                 return self._result(s,False,issues+['REPLAY_NOT_NEW_FLAT_EVIDENCE'])
             if s['sequence'] and h.sequence!=s['sequence']+1:issues.append('SNAPSHOT_SEQUENCE_GAP')
         except (ValueError,TypeError):

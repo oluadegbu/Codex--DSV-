@@ -1,0 +1,55 @@
+{
+  "checked_at_utc": "2026-12-02T04:46:36Z",
+  "repository": "oluadegbu/Codex--DSV-",
+  "dat_pr": 2,
+  "dat_branch": "research/dat-mt5-edge-phase1",
+  "checked_remote_head": "4f2df4637a764c86e246d15668e006848f668140",
+  "designated_status_path": "research/dat_mt5_edge/STATUS.md",
+  "published_status_updated_at_utc": "2026-12-02T03:59:12Z",
+  "published_implementation_commit": "859bbc23340d18fd693c3d637f92a82efc63fde2",
+  "remote_certificate": {
+    "tests_run": 299,
+    "passed": true,
+    "completed_actions": [
+      "DAT_MT5_DEV_0007",
+      "DAT_MT5_DEV_0008",
+      "DAT_MT5_DEV_0009",
+      "DAT_MT5_DEV_0010",
+      "DAT_MT5_DEV_0011"
+    ]
+  },
+  "root_status_exists": false,
+  "local_inventory": {
+    "matched": 62,
+    "new_local": [],
+    "newline_only": [
+      "research/dat_mt5_edge/phase71/__init__.py",
+      "research/dat_mt5_edge/phase71/preflight.py",
+      "research/dat_mt5_edge/phase71/test_preflight.py",
+      "research/dat_mt5_edge/phase7/test_simulator.py",
+      "research/dat_mt5_edge/phase7/__init__.py",
+      "research/dat_mt5_edge/tests_phase6_2/test_readiness.py",
+      "research/dat_mt5_edge/phase4/__init__.py",
+      "research/dat_mt5_edge/phase4/collector.py",
+      "research/dat_mt5_edge/phase6_2/__init__.py",
+      "research/dat_mt5_edge/phase6_2/readiness.py",
+      "research/dat_mt5_edge/phase6_2/shadow.py"
+    ],
+    "changed": [
+      "research/dat_mt5_edge/phase6_7/CONNECTIVITY_RECOVERY_2026_11_29.json"
+    ]
+  },
+  "unpublished_completed_implementation_found": false,
+  "local_metadata_draft": "Historical detailed metadata draft for an already published aggregate; no market rows/audit executed; intentionally not republished",
+  "other_reporting_branch_read_only_check": {
+    "pr": 1,
+    "head": "67ae2dabda0797718b6c602cc3c3136ca876aa22",
+    "branch": "codex/dmb-shadow-publication-20261012-fd92f06",
+    "status_paths": [],
+    "modified": false
+  },
+  "master_brain_audit_refs_and_exact_time": "NOT_SUPPLIED; discrepancy cause not inferred",
+  "reporting_locator": "https://api.github.com/repos/oluadegbu/Codex--DSV-/contents/research/dat_mt5_edge/STATUS.md?ref=research%2Fdat-mt5-edge-phase1",
+  "broker_connected": false,
+  "production_modified": false
+}

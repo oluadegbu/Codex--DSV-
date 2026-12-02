@@ -1,9 +1,9 @@
-# DAT MT5 — authorized bounded batch 0003
+# DAT MT5 — reconciliation and bounded batch 0004
 
-Informational view only. Authority is the operator's explicit batch 0003 instruction, not this file, a queue entry, receipt or heartbeat.
+Informational view only; authority is the operator's explicit reconciliation/continued offline-development instruction.
 
-Completed DAT_MT5_DEV_0007–0011 within offline model/preparation scope: durable cancellation/late-fill quarantine; explicit margin/FX; netting/hedging inventory; independent watchdog/fixture flat evidence; native compilation/source/EX5/account-isolation preparation. Actual native compilation/runtime, OS watchdog, account/broker semantics and persistent DCDL execution remain uncertified/inactive.
+Verified the previous directive was executed and published at DAT PR #2 head 4f2df4637a764c86e246d15668e006848f668140. Designated STATUS.md was updated December 2 at 03:59:12 UTC (December 1 New York); remote certificate records 299 passing tests. No completed unpublished implementation was found. The detailed old local metadata draft and fetch newline artifacts are excluded.
 
-Next selected: **DAT_MT5_DEV_0018**, a mutation-free unified safety-evidence facade with cross-model owner/clock/sequence/scope checks. **0019** is dependency-queued fault replay. Do not reselect completed actions. Historical audit remains its independent blocked standard-user foreground lane.
+Completed DAT_MT5_DEV_0018 and 0019: mutation-free unified evidence facade, replay-clock correction and deterministic adversarial/fault/rounding tests. No native or broker activation. Current implementation/test evidence and append-only receipts are in STATUS.md/TASK_RECEIPTS.jsonl.
 
-All prior records and existing DDB/financial approval boundaries remain unchanged. STATUS.md identifies the exact implementation commit and tests; TASK_RECEIPTS.jsonl appends completion views without triggering execution. No background continuation or broker authority is implied.
+Next selected DAT_MT5_DEV_0020: partial reservation/reversal/deal linkage and contract/currency evidence boundaries. Native/historical/financial gates remain separate. No background continuation or authority is granted by this file.
