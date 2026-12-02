@@ -1,0 +1,21 @@
+{
+  "as_of_utc": "2026-11-29T08:31:14Z",
+  "scope": "SANITIZED_AGGREGATE_METADATA_ONLY",
+  "remote_filesystem_responding": true,
+  "authorized_source_accessible": true,
+  "root_file_entries": 36,
+  "root_directory_entries": 12,
+  "nested_inventory_complete": false,
+  "restricted_worker_verified": false,
+  "restricted_execution_status": "BLOCKED",
+  "reason": "Existing standard-user session disconnected; no supported execution-interface session selector. Effective token and read-only permissions unverified.",
+  "market_rows_inspected": 0,
+  "certified_datasets": 0,
+  "actual_coverage": "UNKNOWN",
+  "provenance_and_rights": "UNKNOWN",
+  "audit_workload_run": false,
+  "source_data_modified": false,
+  "sealed_holdout_accessed": false,
+  "packages_rebuilt": false,
+  "operator_action": "Run existing Phase 6.6S foreground block in the approved standard-user session; return preflight/census results privately."
+}

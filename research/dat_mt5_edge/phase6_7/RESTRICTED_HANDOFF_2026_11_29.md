@@ -1,0 +1,15 @@
+# Consolidated operator action — existing restricted foreground audit
+
+2026-11-29. Remote management/filesystem connectivity has been freshly verified. The existing source directory and separately reported master-status file exist. No master-status contents were read or modified.
+
+The management process reports Administrator and administrator-group membership. The approved research account is enabled and not a direct local Administrators member, but its existing session is disconnected. Direct group-membership metadata is not effective-token/integrity/read-only ACL proof; the returned integrity field was empty. The available command interface has no user/session selector. Therefore no restricted workload was launched and no data row, archive contents or sealed holdout was read. No privilege substitution or session manipulation attempted.
+
+**One consolidated operator request:** resume the existing approved standard-user session through the normal authorized interactive route. In normal non-elevated PowerShell, run the **one complete existing block in [Phase 6.6S RUN.md](../phase6_6s/RUN.md)**. Use the already designated source and local research account at its two prompts. Leave the foreground window open and return launch-result.json plus inventory_summary.json through an authorized private channel (or the exact preflight failure if blocked). No passwords or new credentials are requested. Do not use the Administrator management shell, Run as Administrator, runas, policy bypass, ACL edits, installation, service or scheduler.
+
+Reuse is verified: published audit Git blob `cf98f7097dbfed503eada1e2d530802cb447dbd4`; launcher blob `5abb5bab5787c0d6f82a7f23ebde31b8a04b91e9`; command instructions blob `e8b1d535ef2d38a2a6fbb1266ca2d626d46cb862`. They match the previously reviewed package and hashes. No rebuild or remote script deployment performed.
+
+The existing launcher verifies effective SID/token/integrity, conservative read-only source/ancestor ACLs, isolated output, existing Python/dependencies, exact code hashes and resource containment before processing. Actual worker checks remain pending. Its Windows compilation/runtime is not certified here. Any failure is a stop, not authorization for a fallback or security change.
+
+Default run is a checksum/metadata census, **not quality certification**. After valid outputs arrive, review bounded pre-holdout schema and independent clock/provenance/rights evidence under the same worker, then invoke existing CSV/GZIP quality mode only where supported. Protected/binary/pickle files are not decoded, unpickled or executed. Do not infer dates from filenames or open sealed data. Multi-year completeness requires bounded chunk and calendar reconciliation.
+
+Current disposition: source accessibility VERIFIED for management identity; restricted research execution BLOCKED; market rows inspected 0; certified datasets 0; coverage/provenance/rights UNKNOWN. No new account, credential, security policy, production, MT5, broker, trading or SHADOW action authorized. If preflight identifies a genuine permission/dependency gate, return that single concrete failure before proposing changes.

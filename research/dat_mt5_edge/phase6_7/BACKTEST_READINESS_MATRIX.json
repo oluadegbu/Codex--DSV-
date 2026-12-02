@@ -1,0 +1,137 @@
+{
+  "best_certified_dataset": null,
+  "qualified_candidates": 0,
+  "backtest_authorized_to_start": false,
+  "groups": [
+    {
+      "instrument": "EURUSD M1",
+      "status": "BLOCKED",
+      "compatible_families_if_certified": [
+        "London Asia-range sweep reversal",
+        "NY breakout/retest continuation",
+        "Liquidity sweep / MSS / retest"
+      ],
+      "costs_and_contracts": "Require instrument-specific verified specification; no invented numeric cost assumptions",
+      "partitions": null,
+      "reason": "Actual coverage, prior evaluated-period lineage, timezone, rights and costs unresolved"
+    },
+    {
+      "instrument": "GBPUSD M1",
+      "status": "BLOCKED",
+      "compatible_families_if_certified": [
+        "London Asia-range sweep reversal",
+        "NY breakout/retest continuation",
+        "Liquidity sweep / MSS / retest"
+      ],
+      "costs_and_contracts": "Require instrument-specific verified specification; no invented numeric cost assumptions",
+      "partitions": null,
+      "reason": "Actual coverage, prior evaluated-period lineage, timezone, rights and costs unresolved"
+    },
+    {
+      "instrument": "XAUUSD / Gold",
+      "status": "BLOCKED",
+      "compatible_families_if_certified": [
+        "London Asia-range sweep reversal",
+        "NY breakout/retest continuation",
+        "Liquidity sweep / MSS / retest"
+      ],
+      "costs_and_contracts": "Require instrument-specific verified specification; no invented numeric cost assumptions",
+      "partitions": null,
+      "reason": "Actual coverage, prior evaluated-period lineage, timezone, rights and costs unresolved"
+    },
+    {
+      "instrument": "BTCUSD / BTCUSDT",
+      "status": "BLOCKED",
+      "compatible_families_if_certified": [
+        "London Asia-range sweep reversal",
+        "NY breakout/retest continuation",
+        "Liquidity sweep / MSS / retest"
+      ],
+      "costs_and_contracts": "Require instrument-specific verified specification; no invented numeric cost assumptions",
+      "partitions": null,
+      "reason": "Actual coverage, prior evaluated-period lineage, timezone, rights and costs unresolved"
+    },
+    {
+      "instrument": "Other FX",
+      "status": "BLOCKED",
+      "compatible_families_if_certified": [
+        "London Asia-range sweep reversal",
+        "NY breakout/retest continuation",
+        "Liquidity sweep / MSS / retest"
+      ],
+      "costs_and_contracts": "Require instrument-specific verified specification; no invented numeric cost assumptions",
+      "partitions": null,
+      "reason": "Actual coverage, prior evaluated-period lineage, timezone, rights and costs unresolved"
+    },
+    {
+      "instrument": "ES / MES",
+      "status": "BLOCKED",
+      "compatible_families_if_certified": [
+        "London Asia-range sweep reversal",
+        "NY breakout/retest continuation",
+        "Liquidity sweep / MSS / retest"
+      ],
+      "costs_and_contracts": "Require instrument-specific verified specification; no invented numeric cost assumptions",
+      "partitions": null,
+      "reason": "Actual coverage, prior evaluated-period lineage, timezone, rights and costs unresolved"
+    },
+    {
+      "instrument": "NQ / MNQ",
+      "status": "BLOCKED",
+      "compatible_families_if_certified": [
+        "London Asia-range sweep reversal",
+        "NY breakout/retest continuation",
+        "Liquidity sweep / MSS / retest"
+      ],
+      "costs_and_contracts": "Require instrument-specific verified specification; no invented numeric cost assumptions",
+      "partitions": null,
+      "reason": "Actual coverage, prior evaluated-period lineage, timezone, rights and costs unresolved"
+    },
+    {
+      "instrument": "YM / MYM",
+      "status": "BLOCKED",
+      "compatible_families_if_certified": [
+        "London Asia-range sweep reversal",
+        "NY breakout/retest continuation",
+        "Liquidity sweep / MSS / retest"
+      ],
+      "costs_and_contracts": "Require instrument-specific verified specification; no invented numeric cost assumptions",
+      "partitions": null,
+      "reason": "Actual coverage, prior evaluated-period lineage, timezone, rights and costs unresolved"
+    },
+    {
+      "instrument": "GC / MGC",
+      "status": "BLOCKED",
+      "compatible_families_if_certified": [
+        "London Asia-range sweep reversal",
+        "NY breakout/retest continuation",
+        "Liquidity sweep / MSS / retest"
+      ],
+      "costs_and_contracts": "Require instrument-specific verified specification; no invented numeric cost assumptions",
+      "partitions": null,
+      "reason": "Actual coverage, prior evaluated-period lineage, timezone, rights and costs unresolved"
+    },
+    {
+      "instrument": "Other crypto / futures",
+      "status": "BLOCKED",
+      "compatible_families_if_certified": [
+        "London Asia-range sweep reversal",
+        "NY breakout/retest continuation",
+        "Liquidity sweep / MSS / retest"
+      ],
+      "costs_and_contracts": "Require instrument-specific verified specification; no invented numeric cost assumptions",
+      "partitions": null,
+      "reason": "Actual coverage, prior evaluated-period lineage, timezone, rights and costs unresolved"
+    }
+  ],
+  "sealed_2026_holdout": "PRESERVED_UNOPENED",
+  "next_plan_rules": [
+    "No date partitions invented before actual coverage reconciliation",
+    "Previously evaluated periods stay evaluated; never fresh OOS",
+    "Exclude sealed 2026 holdout and any unreviewed mixed file",
+    "Predeclare chronological training, validation and untouched eligible test periods before strategy results",
+    "Preserve existing statistical/trade-count gates; missing threshold evidence blocks rather than invents a pass",
+    "Assess session/regime/year coverage, executable costs and randomized controls before candidate ranking"
+  ],
+  "optimization_started": false
+}

@@ -1,0 +1,527 @@
+{
+  "schema": "DAT_MT5_LOCAL_DEVELOPMENT_QUEUE_V1",
+  "informational_local_planning_only": true,
+  "authority_source": "Explicit user offline development directive; not this JSON or Markdown",
+  "as_of_utc": "2026-12-02T04:49:00Z",
+  "batch_limit_actions": 2,
+  "native_worker_activated": false,
+  "actions": [
+    {
+      "action_id": "DAT_MT5_DEV_0001",
+      "objective": "Reconcile project backlog and implement deterministic scope/dependency-aware selector",
+      "priority": "P0",
+      "dependencies": [],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Bounded offline implementation and tests pass; no native or financial authority"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "one bounded development cycle",
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "development/queue.py",
+        "development/test_worker.py"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0002",
+      "objective": "Reuse DDB contracts for offline claim/lease/correlation/receipt/pause/revocation and signed-mailbox tests",
+      "priority": "P0",
+      "dependencies": [],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Bounded offline implementation and tests pass; no native or financial authority"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "one bounded development cycle",
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "development/worker.py",
+        "development/test_worker.py",
+        "development/DDB_REUSE_LOCK.json"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0003",
+      "objective": "Integrate event reducer with a compatible durable offline fill-replay component",
+      "priority": "P0",
+      "dependencies": [],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Bounded offline implementation and tests pass; no native or financial authority"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "one bounded development cycle",
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "operator_strategy/fill_replay.py",
+        "operator_strategy/test_fill_replay.py"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0004",
+      "objective": "Review operator rule semantics, fixed indicator warmup and original-version position ownership",
+      "priority": "P0",
+      "dependencies": [],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "operator_strategy/runtime.py",
+        "operator_strategy/test_semantics_v2.py",
+        "development/results/batch_0002.json"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0005",
+      "objective": "Define trusted context units/provenance/clock/quality contracts and adverse MODE B/C fixtures",
+      "priority": "P0",
+      "dependencies": [
+        "DAT_MT5_DEV_0004"
+      ],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "operator_strategy/context.py",
+        "operator_strategy/test_context.py",
+        "development/results/batch_0002.json"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0006",
+      "objective": "Reconcile synthetic order/deal/position snapshots with partial-fill risk and protective-stop obligations",
+      "priority": "P0",
+      "dependencies": [
+        "DAT_MT5_DEV_0003"
+      ],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "operator_strategy/snapshots.py",
+        "operator_strategy/test_snapshots.py",
+        "development/results/batch_0002.json"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0007",
+      "objective": "Expand cancellation races and late-fill snapshot quarantine",
+      "priority": "P1",
+      "dependencies": [
+        "DAT_MT5_DEV_0006"
+      ],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Do not repeat; retain evidence. Completion covers authorized offline model/preparation only.",
+      "evidence": [
+        "execution_lab/cancellation.py",
+        "execution_lab/test_batch3.py",
+        "development/results/batch_0003.json"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0008",
+      "objective": "Define offline verified-contract margin and currency conversion semantics",
+      "priority": "P1",
+      "dependencies": [
+        "DAT_MT5_DEV_0006"
+      ],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Do not repeat; retain evidence. Completion covers authorized offline model/preparation only.",
+      "evidence": [
+        "execution_lab/economics.py",
+        "execution_lab/test_batch3.py",
+        "development/results/batch_0003.json"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0009",
+      "objective": "Model offline netting and hedging position ownership",
+      "priority": "P1",
+      "dependencies": [
+        "DAT_MT5_DEV_0008"
+      ],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Do not repeat; retain evidence. Completion covers authorized offline model/preparation only.",
+      "evidence": [
+        "execution_lab/inventory.py",
+        "execution_lab/test_batch3.py",
+        "development/results/batch_0003.json"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0010",
+      "objective": "Design bounded watchdog and independent flat-position evidence",
+      "priority": "P1",
+      "dependencies": [
+        "DAT_MT5_DEV_0006"
+      ],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Do not repeat; retain evidence. Completion covers authorized offline model/preparation only.",
+      "evidence": [
+        "execution_lab/watchdog.py",
+        "execution_lab/test_batch3.py",
+        "development/results/batch_0003.json"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0011",
+      "objective": "Review existing native compilation/source/EX5/account/symbol/investor isolation procedure",
+      "priority": "P1",
+      "dependencies": [],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Do not repeat; retain evidence. Completion covers authorized offline model/preparation only.",
+      "evidence": [
+        "execution_lab/native_prep.py",
+        "development/NATIVE_PREPARATION_0003.md",
+        "execution_lab/test_batch3.py",
+        "development/results/batch_0003.json"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0012",
+      "objective": "Run existing pinned historical audit under verified standard-user foreground context",
+      "priority": "P0",
+      "dependencies": [],
+      "state": "NEEDS_HUMAN",
+      "authorized_scope": [
+        "AUTHORIZED_SOURCE_READ_ONLY"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Effective token/integrity/ACL/dependency/resource preflight and census output"
+      ],
+      "approval_classification": "EXISTING_HUMAN_FOREGROUND_ROUTE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Resume approved standard-user session and run existing Phase 6.6S command; return private results",
+      "evidence": []
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0013",
+      "objective": "Bind DAT to DMB-certified restricted native worker and authenticated DAT template",
+      "priority": "P0",
+      "dependencies": [],
+      "state": "BLOCKED",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "NATIVE_CERTIFICATION_AND_BINDING_REQUIRED",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "DMB review of pinned adapter contract, template, peer, workspace and certification evidence; no activation",
+      "evidence": []
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0014",
+      "objective": "Participate in one separately authorized supervised native development cycle",
+      "priority": "P1",
+      "dependencies": [
+        "DAT_MT5_DEV_0013"
+      ],
+      "state": "BLOCKED",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "EXPLICIT_SUPERVISED_NATIVE_SCOPE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Participate in one separately authorized supervised native development cycle",
+      "evidence": []
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0015",
+      "objective": "Prepare bounded unattended pilot only after native certification and specific approval",
+      "priority": "P2",
+      "dependencies": [
+        "DAT_MT5_DEV_0014"
+      ],
+      "state": "NEEDS_HUMAN",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "EXPLICIT_PERSISTENT_WORKER_APPROVAL",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Prepare bounded unattended pilot only after native certification and specific approval",
+      "evidence": []
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0016",
+      "objective": "Execute Gate A read-only broker preflight only after separate approval",
+      "priority": "P2",
+      "dependencies": [],
+      "state": "NEEDS_HUMAN",
+      "authorized_scope": [
+        "BROKER_READ_ONLY"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "EXPLICIT_GATE_A",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Complete private prerequisites; request separate Gate A authorization when review-ready",
+      "evidence": []
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0017",
+      "objective": "Execute bounded Gate B demo canary only after separate approval",
+      "priority": "P2",
+      "dependencies": [
+        "DAT_MT5_DEV_0016"
+      ],
+      "state": "NEEDS_HUMAN",
+      "authorized_scope": [
+        "DEMO_BROKER_MUTATION"
+      ],
+      "acceptance_criteria": [
+        "Reviewed offline semantics and adversarial fixtures with deterministic risk controls"
+      ],
+      "evidence_requirements": [
+        "Exact implementation commit and reproducible test artifact"
+      ],
+      "approval_classification": "EXPLICIT_GATE_B",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Remain disabled until real adapter/safety evidence and fresh Gate B authorization",
+      "evidence": []
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0018",
+      "objective": "Integrate cancellation, economics, inventory and watchdog evidence into a mutation-free unified offline adapter facade",
+      "priority": "P0",
+      "dependencies": [
+        "DAT_MT5_DEV_0007",
+        "DAT_MT5_DEV_0008",
+        "DAT_MT5_DEV_0009",
+        "DAT_MT5_DEV_0010"
+      ],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Correlate fresh account/scope/sequence/owner facts across models without relaxing existing controller gates",
+        "Replay contradictory and incomplete evidence fail-closed"
+      ],
+      "evidence_requirements": [
+        "Reproducible integrated adversarial tests and exact source commit"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "execution_lab/facade.py",
+        "execution_lab/test_facade.py",
+        "development/results/batch_0004.json"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0019",
+      "objective": "Expand deterministic crash/replay and rounding boundary coverage for the unified offline facade",
+      "priority": "P1",
+      "dependencies": [
+        "DAT_MT5_DEV_0018"
+      ],
+      "state": "COMPLETE",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Correlate fresh account/scope/sequence/owner facts across models without relaxing existing controller gates",
+        "Replay contradictory and incomplete evidence fail-closed"
+      ],
+      "evidence_requirements": [
+        "Reproducible integrated adversarial tests and exact source commit"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Do not repeat; retain evidence",
+      "evidence": [
+        "execution_lab/facade.py",
+        "execution_lab/test_facade.py",
+        "development/results/batch_0004.json"
+      ]
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0020",
+      "objective": "Resolve partial-order reservation and reversal/deal-linkage semantics in the offline facade without weakening hard caps",
+      "priority": "P0",
+      "dependencies": [
+        "DAT_MT5_DEV_0018",
+        "DAT_MT5_DEV_0019"
+      ],
+      "state": "READY",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Explicit single-order partial-fill reservation accounting and complete reversal/close deal linkage",
+        "Cross-currency contract mismatch stays blocked until a reviewed conversion profile exists",
+        "No authorization or hard-cap relaxation"
+      ],
+      "evidence_requirements": [
+        "Deterministic boundary/fault fixtures and exact commit"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Define reservation/deal linkage cases and extend the mutation-free facade under existing risk gates",
+      "evidence": []
+    }
+  ]
+}
