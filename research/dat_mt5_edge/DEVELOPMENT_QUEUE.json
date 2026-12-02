@@ -2,8 +2,8 @@
   "schema": "DAT_MT5_LOCAL_DEVELOPMENT_QUEUE_V1",
   "informational_local_planning_only": true,
   "authority_source": "Explicit user offline development directive; not this JSON or Markdown",
-  "as_of_utc": "2026-11-29T11:06:48Z",
-  "batch_limit_actions": 3,
+  "as_of_utc": "2026-12-02T03:51:45Z",
+  "batch_limit_actions": 5,
   "native_worker_activated": false,
   "actions": [
     {
@@ -171,7 +171,7 @@
       "dependencies": [
         "DAT_MT5_DEV_0006"
       ],
-      "state": "READY",
+      "state": "COMPLETE",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",
@@ -185,8 +185,12 @@
       ],
       "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
       "estimated_effort": "1-2 focused offline cycles",
-      "next_executable_action": "Expand cancellation races and late-fill snapshot quarantine",
-      "evidence": []
+      "next_executable_action": "Do not repeat; retain evidence. Completion covers authorized offline model/preparation only.",
+      "evidence": [
+        "execution_lab/cancellation.py",
+        "execution_lab/test_batch3.py",
+        "development/results/batch_0003.json"
+      ]
     },
     {
       "action_id": "DAT_MT5_DEV_0008",
@@ -195,7 +199,7 @@
       "dependencies": [
         "DAT_MT5_DEV_0006"
       ],
-      "state": "READY",
+      "state": "COMPLETE",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",
@@ -209,8 +213,12 @@
       ],
       "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
       "estimated_effort": "1-2 focused offline cycles",
-      "next_executable_action": "Define offline verified-contract margin and currency conversion semantics",
-      "evidence": []
+      "next_executable_action": "Do not repeat; retain evidence. Completion covers authorized offline model/preparation only.",
+      "evidence": [
+        "execution_lab/economics.py",
+        "execution_lab/test_batch3.py",
+        "development/results/batch_0003.json"
+      ]
     },
     {
       "action_id": "DAT_MT5_DEV_0009",
@@ -219,7 +227,7 @@
       "dependencies": [
         "DAT_MT5_DEV_0008"
       ],
-      "state": "QUEUED",
+      "state": "COMPLETE",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",
@@ -233,8 +241,12 @@
       ],
       "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
       "estimated_effort": "1-2 focused offline cycles",
-      "next_executable_action": "Model offline netting and hedging position ownership",
-      "evidence": []
+      "next_executable_action": "Do not repeat; retain evidence. Completion covers authorized offline model/preparation only.",
+      "evidence": [
+        "execution_lab/inventory.py",
+        "execution_lab/test_batch3.py",
+        "development/results/batch_0003.json"
+      ]
     },
     {
       "action_id": "DAT_MT5_DEV_0010",
@@ -243,7 +255,7 @@
       "dependencies": [
         "DAT_MT5_DEV_0006"
       ],
-      "state": "READY",
+      "state": "COMPLETE",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",
@@ -257,15 +269,19 @@
       ],
       "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
       "estimated_effort": "1-2 focused offline cycles",
-      "next_executable_action": "Design bounded watchdog and independent flat-position evidence",
-      "evidence": []
+      "next_executable_action": "Do not repeat; retain evidence. Completion covers authorized offline model/preparation only.",
+      "evidence": [
+        "execution_lab/watchdog.py",
+        "execution_lab/test_batch3.py",
+        "development/results/batch_0003.json"
+      ]
     },
     {
       "action_id": "DAT_MT5_DEV_0011",
       "objective": "Review existing native compilation/source/EX5/account/symbol/investor isolation procedure",
       "priority": "P1",
       "dependencies": [],
-      "state": "READY",
+      "state": "COMPLETE",
       "authorized_scope": [
         "OFFLINE_IMPLEMENTATION",
         "SYNTHETIC_TESTS",
@@ -279,8 +295,13 @@
       ],
       "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
       "estimated_effort": "1-2 focused offline cycles",
-      "next_executable_action": "Review existing native compilation/source/EX5/account/symbol/investor isolation procedure",
-      "evidence": []
+      "next_executable_action": "Do not repeat; retain evidence. Completion covers authorized offline model/preparation only.",
+      "evidence": [
+        "execution_lab/native_prep.py",
+        "development/NATIVE_PREPARATION_0003.md",
+        "execution_lab/test_batch3.py",
+        "development/results/batch_0003.json"
+      ]
     },
     {
       "action_id": "DAT_MT5_DEV_0012",
@@ -412,6 +433,59 @@
       "approval_classification": "EXPLICIT_GATE_B",
       "estimated_effort": "1-2 focused offline cycles",
       "next_executable_action": "Remain disabled until real adapter/safety evidence and fresh Gate B authorization",
+      "evidence": []
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0018",
+      "objective": "Integrate cancellation, economics, inventory and watchdog evidence into a mutation-free unified offline adapter facade",
+      "priority": "P0",
+      "dependencies": [
+        "DAT_MT5_DEV_0007",
+        "DAT_MT5_DEV_0008",
+        "DAT_MT5_DEV_0009",
+        "DAT_MT5_DEV_0010"
+      ],
+      "state": "READY",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Correlate fresh account/scope/sequence/owner facts across models without relaxing existing controller gates",
+        "Replay contradictory and incomplete evidence fail-closed"
+      ],
+      "evidence_requirements": [
+        "Reproducible integrated adversarial tests and exact source commit"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Define unified evidence input/output and adversarial replay fixtures",
+      "evidence": []
+    },
+    {
+      "action_id": "DAT_MT5_DEV_0019",
+      "objective": "Expand deterministic crash/replay and rounding boundary coverage for the unified offline facade",
+      "priority": "P1",
+      "dependencies": [
+        "DAT_MT5_DEV_0018"
+      ],
+      "state": "QUEUED",
+      "authorized_scope": [
+        "OFFLINE_IMPLEMENTATION",
+        "SYNTHETIC_TESTS",
+        "DOCUMENTATION"
+      ],
+      "acceptance_criteria": [
+        "Correlate fresh account/scope/sequence/owner facts across models without relaxing existing controller gates",
+        "Replay contradictory and incomplete evidence fail-closed"
+      ],
+      "evidence_requirements": [
+        "Reproducible integrated adversarial tests and exact source commit"
+      ],
+      "approval_classification": "AUTHORIZED_LOCAL_OFFLINE",
+      "estimated_effort": "1-2 focused offline cycles",
+      "next_executable_action": "Inject bounded cancellation/FX/inventory/watchdog faults after facade integration",
       "evidence": []
     }
   ]

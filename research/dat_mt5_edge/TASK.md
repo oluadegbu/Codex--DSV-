@@ -1,15 +1,9 @@
-# DAT MT5 — authorized bounded batch 0002
+# DAT MT5 — authorized bounded batch 0003
 
-Informational view only. Authority is the operator's explicit instruction to continue the existing authorized queue. This file, a receipt or a heartbeat never grants native or financial execution authority.
+Informational view only. Authority is the operator's explicit batch 0003 instruction, not this file, a queue entry, receipt or heartbeat.
 
-Completed **DAT_MT5_DEV_0004, DAT_MT5_DEV_0005 and DAT_MT5_DEV_0006** in this three-action batch. Implemented fixes after source review, rather than repeating unchanged verification:
+Completed DAT_MT5_DEV_0007–0011 within offline model/preparation scope: durable cancellation/late-fill quarantine; explicit margin/FX; netting/hedging inventory; independent watchdog/fixture flat evidence; native compilation/source/EX5/account-isolation preparation. Actual native compilation/runtime, OS watchdog, account/broker semantics and persistent DCDL execution remain uncertified/inactive.
 
-- Fixed-window V2 indicators and immutable strategy-version binding; legacy management retains original semantics and ownership.
-- Typed registered synthetic context/provenance/units/clock/quality contract, measured fixtures and reduction-only MODE B/C behavior.
-- Owned partial-fill order/deal/position snapshot reconciliation, durable replay, protection obligations and fixture-only flat evidence.
+Next selected: **DAT_MT5_DEV_0018**, a mutation-free unified safety-evidence facade with cross-model owner/clock/sequence/scope checks. **0019** is dependency-queued fault replay. Do not reselect completed actions. Historical audit remains its independent blocked standard-user foreground lane.
 
-Actual implementation commit, tests and completion receipts are recorded in STATUS.md and TASK_RECEIPTS.jsonl. The prior actions 0001–0003 and their receipts remain unchanged.
-
-Next selected eligible action: **DAT_MT5_DEV_0007** — cancellation races and late-fill snapshot quarantine. DAT_MT5_DEV_0008 (margin/FX), 0010 (watchdog) and 0011 (native preparation) are also independently eligible at P1; 0007 wins the deterministic ID tie-break. No routine operator task selection is required.
-
-Historical source processing remains blocked on the existing standard-user foreground handoff. DDB contracts, native activation, Gate A/B and live prohibitions are unchanged. No persistent worker, polling, broker, terminal, credentials, production or sealed-holdout access in this batch.
+All prior records and existing DDB/financial approval boundaries remain unchanged. STATUS.md identifies the exact implementation commit and tests; TASK_RECEIPTS.jsonl appends completion views without triggering execution. No background continuation or broker authority is implied.

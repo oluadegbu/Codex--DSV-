@@ -1,6 +1,6 @@
 {
   "schema": "DAT_MT5_INFORMATIONAL_HEARTBEAT_VIEW_V1",
-  "generated_at_utc": "2026-11-29T11:08:25Z",
+  "generated_at_utc": "2026-12-02T03:51:45Z",
   "state": "BOUNDED_OFFLINE_BATCH_COMPLETE",
   "live_heartbeat": false,
   "native_worker_activated": false,
@@ -8,13 +8,15 @@
   "proposed_fallback_poll_seconds": 420,
   "fallback_configurable_after_review": true,
   "polling_active": false,
-  "next_selected_local_action": "DAT_MT5_DEV_0007",
+  "next_selected_local_action": "DAT_MT5_DEV_0018",
   "execution_authority": false,
   "financial_execution_authority": false,
   "note": "Static view, not liveness proof or an automatic chat-wakeup mechanism.",
   "completed_batch_action_ids": [
-    "DAT_MT5_DEV_0004",
-    "DAT_MT5_DEV_0005",
-    "DAT_MT5_DEV_0006"
+    "DAT_MT5_DEV_0007",
+    "DAT_MT5_DEV_0008",
+    "DAT_MT5_DEV_0009",
+    "DAT_MT5_DEV_0010",
+    "DAT_MT5_DEV_0011"
   ]
 }

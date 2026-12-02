@@ -1,0 +1,10 @@
+{
+  "ex5_sha256": null,
+  "gate_a_authorized": false,
+  "gate_b_authorized": false,
+  "native_compilation_verified": false,
+  "next_action": "independent source/compiler/build and investor-isolation review before any Gate A request",
+  "operational_ready": false,
+  "source_git_blob": "36ed923809d3e1269ee394141c809c855fa02157",
+  "source_sha256": "4dd8f8ce2e90a36422d087806f6f5374f490ab418416b7be5d0bf1a7456b6e80"
+}
