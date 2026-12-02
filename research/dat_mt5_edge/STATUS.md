@@ -1,73 +1,71 @@
 # DAT MT5 — STATUS
 
-- Current phase: authorized bounded development batch 0002 complete; operator semantics, typed risk fixtures and owned partial-fill snapshots.
-- Last updated (UTC): 2026-11-29T11:12:42Z.
-- Completed action IDs this cycle: DAT_MT5_DEV_0004, DAT_MT5_DEV_0005, DAT_MT5_DEV_0006.
-- Exact implementation commit: `08d3af100df2ff931149aa9bb01cf9bd86f05687`.
+- Current phase: authorized offline development batch 0003 complete.
+- Last updated (UTC): 2026-12-02T03:59:12Z.
+- Completed task IDs: DAT_MT5_DEV_0007, DAT_MT5_DEV_0008, DAT_MT5_DEV_0009, DAT_MT5_DEV_0010, DAT_MT5_DEV_0011.
+- Exact implementation commit: `859bbc23340d18fd693c3d637f92a82efc63fde2`.
 - Reporting commit: latest Git history entry for this file, published with append-only completion views.
 - Repository / branch: oluadegbu/Codex--DSV- / research/dat-mt5-edge-phase1; existing draft PR #2, unmerged.
-- Scope: explicit local offline development; no broker, native worker, persistent activation or financial authority.
+- Completion scope: offline evidence models and native preparation only. No runtime, broker or financial authority.
 
-## Actual changes
+## Completed changes
 
-- Reviewed rule/indicator/ownership semantics. Added V2 explicit fixed warmup windows and validation of every configured entry operand before Boolean short-circuiting.
-- Fixed immutable strategy ID/version binding to full definition hash, with a one-time durable registration audit event. Original-version managers retain ownership; replacements, disable/restart or missing owner metadata cannot adopt positions.
-- V1 close/SMA behavior remains; new V1 EMA entries now require an explicit new V2 definition/version. V1 historical results and original-position EMA exit semantics are retained. No automatic journal or research-definition migration.
-- Added registered synthetic context contracts for source/provenance, units, quality, clocks and calibrated-confidence references. Fixtures measure return volatility/momentum, spread/utilization and DST sessions; unavailable confidence is not invented.
-- MODE A remains advisory; MODE B/C use approved reduction-only settings through the existing hard controller. Context spread must match fresh executable fixture quotes; missing/stale/wrong-unit evidence and reductions below the approved floor reject.
-- Added durable owned order/deal/position snapshot reconciliation over existing event reducer/FillReplay. Exact owner is pinned before events. Quantity, chronology, weighted entry, remainder, commission, quote and protection checks produce evidence only.
-- Missing protection, risk/cost/spread breach, gaps and unquantified remainder risk fail closed. Entries after exits are rejected pending late-fill/netting review. Fixture flat evidence never becomes independent broker flat proof.
-- Reconciled existing immutable queue specifications; advanced 0004–0006 and newly eligible dependencies. Updated TASK/HEARTBEAT and appended three completion records, preserving all three prior receipts.
-- DDB protocols/signatures, development-worker authority checks, atomic SimBroker, original risk policy and all prior certificates remain unchanged. No DMB PR #1/main/production changes.
+- 0007: durable cancellation/late-fill review around the unchanged FillReplay. Unknown state, pending cancellation, late fills, overfills, conflicting replay, gaps and interrupted handoffs cannot be treated as safely cancelled/flat. Quarantine survives restart; known fills remain visible after a crash; no automatic retry or reset.
+- 0008: explicit synthetic notional/leverage and fixed-per-lot margin, fresh direct/inverse bid/ask FX, conservative liability/receipt rounding, PnL/cost conversion, pending margin reserves and non-reducing stress. Unknown routes/modes/units fail closed. Actual broker margin and currency economics remain unverified.
+- 0009: durable netting/hedging inventory evidence, weighted average, partial reduce, reversal, ticket/strategy ownership, gross margin and replay protection. Observed cap breaches remain visible and flagged; netting cannot adopt another strategy version. No hedge margin discount or native account behavior inferred.
+- 0010: separate offline watchdog evaluator/ledger and two-sample fixture flat evidence. Stale/future/regressing/incomplete/foreign evidence, cancellation uncertainty, disconnect, scope expiry and journal failure latch halt. Flat observations do not resume it. No OS process, broker reduction or independently authenticated real flat proof.
+- 0011: native compilation/source/EX5/account-isolation preparation and exact published source manifest. No compiler, EX5 or terminal was run. Supplied build-record consistency cannot prove source-to-binary provenance or authorize Gate A.
+- Added cross-model fixtures and native preparation procedure. Reconciled 19 queued actions with 11 completed; appended new immutable follow-ups without changing existing action specifications.
+- Appended five completion views; prior six receipts preserved byte-for-byte. DDB envelope/signing/worker contracts, strategy runtime, hard risk policy, existing journals and old certificates unchanged.
 
 ## Tests and evidence
 
-- **248 tests passed: 40 new plus all 208 retained checks.**
-- Two full final runs produced identical new certificate SHA256 `91ad9fea04c672c8ab92bb14b9483defc46793b652d45244595338d4513a567b`.
-- Reproduce: `python -m development.certify_batch_0002` from research/dat_mt5_edge.
-- [Certificate](development/results/batch_0002.json) includes source hashes and every test ID; [batch report](development/BATCH_0002.md) explains behavior/limits.
-- Tests cover fixed warmup/prefix invariance, explicit V2 entry, immutable versions/restart/one-time audit, owner isolation, missing opposing context, typed source/unit/quality/clock rejection, confidence absence, MODE A/B/C reductions, quote-spread consistency, minimum-size refusal and DST.
-- Snapshot tests cover partial/cancelled/closed balances, protected/unprotected exposure, unmatched/duplicate/foreign records, cost/risk/spread problems, gap suppression of flat evidence, idempotent restart, original-owner binding, and fail-closed new entry after exit.
-- The existing DCDL queue test was updated only for actual next-action/completed-count progress. Pinned upstream DDB source checks and all worker safety regressions pass unchanged.
-- Old certificate files are immutable revision-specific evidence; none was regenerated.
+- **299 tests passed: 51 new plus all 248 retained checks.**
+- Two complete final runs produced identical new certificate SHA256 `42132e3725a31db910315f7af1aa138d59ff39703531fcc9c093ec41e6d69220`.
+- Reproduce: `python -m development.certify_batch_0003` from research/dat_mt5_edge.
+- [Certificate](development/results/batch_0003.json) contains every test ID and source hashes.
+- New tests cover cancellation races/crashes/replay, conservative direct/inverse FX and reserves, synthetic margin modes, netting reversal/hedging gross exposure, owner/cap rejection, persistent watchdog/expiry/replay behavior, fixture flat evidence, exact native source and deliberately non-certifying build records.
+- Cross-model tests cover cancel uncertainty → latched watchdog, later flat inventory without resume, and adverse FX → gross margin. New models have no network/process/broker transport.
+- Restored only the local fetched MQL5 reference to exact published bytes after detecting a reconstruction-added newline. Published Phase 7.1 source is unchanged and matches SHA256 `4dd8f8ce2e90a36422d087806f6f5374f490ab418416b7be5d0bf1a7456b6e80`.
+- Earlier certificates remain immutable, revision-specific evidence; none was regenerated. Existing worker test expectations changed only for actual queue progress.
 
-## Remaining eligible actions
+## Remaining eligible tasks and next action
 
-- **Selected next: DAT_MT5_DEV_0007 — cancellation races and late-fill snapshot quarantine.**
-- Also READY at P1: DAT_MT5_DEV_0008 (margin/currency semantics), 0010 (watchdog/flat proof), 0011 (native compilation/source/EX5/account/symbol/investor isolation procedure review).
-- 0009 netting/hedging remains dependency-queued. Native supervised/unattended integration, research foreground and financial actions remain blocked or need separate gates.
-- Selection follows priority and immutable ID. No routine operator task-selection prompt is required; no historical-profitability prerequisite was added.
+- **Next selected: DAT_MT5_DEV_0018** — mutation-free unified safety-evidence facade correlating fresh owner/account/scope/sequence facts across cancellation, economics, inventory and watchdog.
+- DAT_MT5_DEV_0019 — deterministic fault/replay and rounding boundaries for the facade, QUEUED until 0018 completes.
+- The current components are separately tested and have cross-model fixtures; they are not a unified native mutation-admission adapter. No additional routine operator task selection is required.
+- Historical profitability remains advisory for operator strategy choice, not a universal execution-engine prerequisite.
 
-## Blockers and required human intervention
+## Genuine blockers and human intervention
 
-- Existing historical standard-user foreground handoff remains pending. Last actual 2026-11-29 management diagnostics verified connectivity/source metadata and a disconnected research session; no fresh VPS diagnostics or data processing in this source-development cycle.
-- One deduplicated manual action remains in HUMAN_APPROVAL_QUEUE.md: resume the approved non-admin session, run the existing Phase 6.6S block and return private preflight/census output or its precise failure. No new credentials or permissions requested.
-- Real context authentication/calibration, actual broker contracts/data rights, margin/FX, netting/hedging, native order semantics, protection assurance and independent watchdog/flat proof are not certified by fixtures.
-- DMB-certified restricted worker and DAT template/workspace/peer/trust binding still required. External dispatch, persistent worker and seven-minute polling fallback remain NOT ACTIVATED. HEARTBEAT is a static view.
-- Gate A (read-only connection) and Gate B (demo canary) remain separate and unapproved. No financial approval is being exercised here.
-- No new spending, install, credential, permission, production or deployment gate was crossed. Current contract checks are internal engineering review, not independent external/native safety certification.
+- Historical research: existing standard-user foreground preflight/census handoff still pending. No VPS or source-data processing in this batch. Last actual management diagnostics from 2026-11-29 verified connectivity/source metadata but not a restricted audit worker. Current session state not rechecked.
+- Existing deduplicated manual action: resume the approved standard-user session, run the existing Phase 6.6S block and return private preflight/census output or exact failure. No new credentials/permissions requested.
+- Native preparation is complete; actual compiler availability/license, isolated build, EX5 provenance, independent review and account/investor/contract evidence remain missing or unverified. Fixture hashes/references cannot substitute for them.
+- Native watchdog process/clock/isolation, complete authenticated broker snapshots, real kill/reduction path, reconnect/backfill, margin/FX/stop/fill/account-mode semantics and broker-flat certification still require independent supervised evidence.
+- DMB PR #1 was read-only rechecked; its head remains `67ae2dabda0797718b6c602cc3c3136ca876aa22`. Pinned contracts pass unchanged. No certified DAT native template/workspace/peer binding was activated here.
+- Gate A and Gate B remain separately unapproved; live trading prohibited. No persistent worker, poller, notification integration or SHADOW activation.
+- No new spending, installation, credential, privilege or production changes were needed. Existing human/native/financial requests stay deduplicated in HUMAN_APPROVAL_QUEUE.md.
 
-## Next authorized action
+## Engineering / research / operational readiness
 
-Continue the selected 0007 review and fixtures in the next bounded authorized execution context, keeping order/deal/position uncertainty fail-closed. Maintain native-preparation task 0011 and margin/watchdog work as eligible independent tracks. The completed three-action batch does not imply a background worker continues after this session.
+- Engineering: five offline model/preparation tasks verified; ordinary independent development remains eligible under 0018.
+- DCDL: receipt/status compatibility retained and native integration preparation available; actual continuous native execution inactive pending certification/authorization. HEARTBEAT is a static view, not liveness.
+- Research: blocked independent lane, no transferred dataset certified, actual coverage/provenance/rights UNKNOWN; sealed holdout untouched.
+- Operational MT5: NO-GO. No actual broker connection, native compilation, terminal/account verification, order or safety certification.
+- Risk: original deterministic controls unchanged. Model consistency or a positive margin budget never grants execution authority or certifies an edge.
+- This batch does not deploy a watchdog/worker or guarantee real flattening. No production, main, DMB PR #1, broker, MT5, account, credential, source-data or holdout mutation.
 
-## Readiness
+## Publication / references
 
-- Engineering: V2 operator semantics, typed synthetic risk inputs and owned partial snapshot model verified offline. Unvalidated operator strategies remain supported under valid configuration and identical hard risk controls.
-- DCDL: unchanged contracts and receipts retained; offline worker preparation ready for DMB review. Native supervised cycle/unattended pilot remain blocked and inactive.
-- Research: transferred market data uninspected; coverage/provenance/rights UNKNOWN; zero certified qualifying edges remains unchanged. No sealed holdout access.
-- Operational MT5/broker: NO-GO; native compilation/account isolation/actual adapter/safety evidence and separate Gate A/B authorizations outstanding.
-- Live trading prohibited. No broker connection, MT5 startup, order, credential access/enrollment, privilege expansion, production/service/SHADOW change or historical-source processing.
-- Publication verified by exact file/commit readback; prior receipt prefix and all out-of-scope blobs preserved.
+Exact status/receipt readbacks, append-only prefix and out-of-scope blob preservation are verified before final reporting.
 
-## References
-
-- [Current batch report](development/BATCH_0002.md)
-- [Development queue](DEVELOPMENT_QUEUE.json)
-- [Durable completion views](TASK_RECEIPTS.jsonl)
-- [Disabled V2 example](operator_strategy/example_v2.json)
-- [DDB integration package](development/NATIVE_INTEGRATION.md)
+- [Batch report](development/BATCH_0003.md)
+- [Native preparation](development/NATIVE_PREPARATION_0003.md)
+- [Disabled native source manifest](execution_lab/native_manifest.json)
+- [Queue](DEVELOPMENT_QUEUE.json)
+- [Completion views](TASK_RECEIPTS.jsonl)
+- [Existing DCDL integration package](development/NATIVE_INTEGRATION.md)
 - [Human queue](HUMAN_APPROVAL_QUEUE.md)
 - [Gate A](phase71/GATE_A_APPROVAL_DRAFT.md) / [Gate B](phase71/GATE_B_REQUIREMENTS.md)
 
-Maintain this designated STATUS.md after every subsequent development cycle.
+Maintain this designated STATUS.md after each subsequent development cycle.
